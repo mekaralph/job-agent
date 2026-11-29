@@ -359,32 +359,6 @@
     "first_seen_at": "2026-11-24T22:00:20.623761+00:00"
   },
   {
-    "id": "a6bf3b2714ac68a0f416",
-    "title": "Medizinische/r Fachangestellte/r (MFA) - Teilzeit",
-    "company": "Praxisklinik West Gottwald Handrik GbR",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004017989-S",
-    "description": "Medizinische/r Fachangestellte/r",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-16",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-11-28T15:54:36.138997+00:00"
-  },
-  {
     "id": "ffc7f746f89eee86cfac",
     "title": "MINIJOB - Hauswirtschaftskraft (m/w/d) für unser Haus Lebensweg",
     "company": "Diakonisches Werk Innere Mission Leipzig e.V.",
@@ -487,32 +461,6 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-11-25T17:43:28.334614+00:00"
-  },
-  {
-    "id": "228272b851282f5ffe13",
-    "title": "Mitarbeiter (m/w/d) Logistik / Warenannahme im Fashion-Bereich Minijob",
-    "company": "TMS Trademarketing Service GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16287-tmstr711153_5-S",
-    "description": "Helfer/in - Verkauf",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-20",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-11-24T22:00:18.548887+00:00"
   },
   {
     "id": "6041ddedfbf2aa4301fa",
@@ -643,6 +591,32 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-11-24T22:00:20.623831+00:00"
+  },
+  {
+    "id": "6121ea465300cad22c6d",
+    "title": "Telefonist, Akquisiteur (m/w/d) im Home Office gesucht (Heimarbeit, Minijob)",
+    "company": "Axel Hoh",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004045305-S",
+    "description": "Telefonist/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-20",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-11-29T15:57:17.542854+00:00"
   },
   {
     "id": "509b17c176c2229b598b",
