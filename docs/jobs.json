@@ -100,6 +100,32 @@
     "first_seen_at": "2026-11-24T22:00:16.572870+00:00"
   },
   {
+    "id": "0e6bbf69f33ffa0254de",
+    "title": "Junior Software Engineer",
+    "company": "Infomedics",
+    "location": "Heemstede, Noord-Holland, Nederland",
+    "url": "https://www.arbeitnow.nl/jobs/companies/infomedics/junior-software-engineer-heemstede-221634",
+    "description": "Junior Software Engineer Vertimart · Exquise · Heemstede / hybrid, 2 days a week on site · 32 to 40 hours Dental practices across the Netherlands use Exquise throughout their working day for appointments, patient records, treatment plans and insurance claims, so reliability matters to the people who depend on it. As a junior engineer, you take well-defined pieces of that work to completion, with experienced colleagues close by. &nbsp; At a glance Stack: C# on the latest stable .NET, ASP.NET Core, EF Core, Blazor, Azure and Bicep. We are migrating from a WPF desktop client. Team: You join a cell: a Product Owner and about three developers, usually a junior, a medior and a senior. A domain holds up to three cells, and we have five. Each domain chooses its own way of working within a shared architecture framework. Location: Heemstede, hybrid, two days a week on site. Salary: €47,000 to €58,000 gross per year, details under What we offer. What you would work on? Exquise is a large WPF desktop application that we are moving to the web, screen by screen, in Blazor. The existing product keeps working for every practice while we do that. Much of the work is moving business logic out of the desktop UI into a backend where we can test it properly. We are also building new things: AI in the consultation room, speech to text for patient records and integrations with the rest of the dental care chain. Today we release once a week, the backend more often. We are working towards up to twenty releases a day, and towards on-call for production. You will help us get there. &nbsp; Your scope: a well-defined task You take a well-defined piece of work through to completion, with an experienced colleague nearby when you need support. Along the way, you learn the codebase, the tooling and how we work. Ask for help early: we would rather you ask than stay blocked. In your first months you have a buddy from another domain, and the senior in your cell helps you day to day. Progress means the task is done, and something you needed help with last time, you now do yourself. &nbsp; What you bring? We look at three areas. For a junior engineer, we want a useful starting point in each one and the drive to keep learning. Mastery comes later. Development: You have started working with C# and .NET: you can write an API endpoint, use dependency injection and usually handle async correctly. You have tried Blazor or another component-based UI framework and want to go further. You write tests alongside your code and know SOLID well enough to discuss design choices with the team. You may use AI coding tools, as long as you understand and can explain the code you submit. DevOps: You understand the route from your machine to a customer: build, test and deploy. You can follow a pipeline definition and have seen infrastructure defined as code, in Bicep, Terraform or something similar. Some familiarity with Azure compute, databases and storage helps. It can come from a job, a course, a certificate or a hobby project. Product and customer: You can explain the problem behind your task and who at the dental practice is affected. When that is unclear, you ask. You do not need experience in the dental domain; curiosity about users matters more. Experience Straight from school is fine, up to about two years of professional experience. Depth and relevance matter more to us than the number. How we work together These apply at every level, from your first week to a domain lead role. We stay with our work until it is done, or until we have clearly agreed who takes it over. When something gets stuck, we make that visible early. Getting work to the customer crosses code, tests, CI/CD and infrastructure such as Bicep. We treat all of it as part of delivery and help each other across those lines. We use the tools we have, AI included, and stay responsible for the result. Anything we ship has been understood and checked by a person. We disagree when the work calls for it, and we give our reasons. Once a decision is made, we back it and do our best work, also when another option was chosen. We work openly: we pair on new or difficult work, review on time and with care, and make time when another team needs us. After release we stay involved and learn from how the work performs. Our technology and ways of working keep changing, and we keep learning with them. Nice to have Healthcare, dental or another domain where a mistake reaches a real person A side project, portfolio or open source work we can look at Dutch at working level Language Our users are Dutch dental practices, and our helpdesk works in Dutch. Day-to-day engineering runs in [Dutch / English]. Dutch is preferred but not required; learning it brings you closer to the people who use what you build. What we offer Salary: €47,000 to €58,000 gross per year at 40 hours. That is 12 monthly salaries plus 8% holiday allowance (€43,519 to €53,704), and a bonus of up to one month's salary that depends on company results. For fewer hours, the salary is pro rata. Pension: You pay no personal contribution to your pension. Flexibility: You work on site in Heemstede two days a week. The other days you work wherever you like. Hours are flexible, the working week starts at 32 hours, and you can swap public holidays for days that suit you better. Development: You get room to grow personally and professionally, with a budget for training and certification. Team: You join a growing company with an informal atmosphere and enthusiastic colleagues. Once a week there is an optional workout with your team, led by a personal trainer. Equipment: You get a laptop and a work-from-home budget. How the process works Expect about six hours of conversations and an assignment of about eight hours. Intake: 30 minutes, online. We explain the process, check whether the work suits you and discuss the level you apply at, with its salary band. Technical interview: 90 minutes, on site. With two senior engineers, you work through a real business problem on the whiteboard. This is where we validate your level. You hear the outcome within 24 hours. Assessment: A take-home assignment, sent five working days ahead. It takes about eight hours on average, but how you spend the time is up to you. What you choose to build and what you leave out, tests for example, is part of what we look at. AI is allowed and recommended; you explain every part and defend the choices as your own. Then a morning on site with two or three senior engineers, at least one of whom you have not met yet. Offer: You hear the decision the same day, with the reasons. On a yes, you go home with a permanent contract Vertimart has already signed, subject to a certificate of good conduct (VOG). If the level we see in the technical interview differs from the one you applied at, we tell you why before the assessment, and you confirm the level and salary band before you start the assignment. We ask a lot in the assessment because a yes means a permanent contract on the spot. If the answer is no at any stage, you hear what was missing and what to work on for a next attempt. Sometimes a colleague who is learning to interview joins the panel as an extra member. How to apply Apply directly through our website. As Vertimart is part of MSPS Groep, all applications are handled by the group's recruitment team. Please include a short note about a piece of work you are proud of and why. Not sure which level is right for you? Simply choose one when applying, and we’ll explore this together during the intake. For any questions, feel free to contact us at . Find more English Speaking Jobs in Netherlands on Arbeitnow",
+    "source": "arbeitnow",
+    "category": "field",
+    "role_family": "field",
+    "role_type": "entry-level",
+    "seniority": "junior",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-30T18:31:35+00:00",
+    "score": 83,
+    "reasons": [
+      "Credible Software Engineer entry point",
+      "Clear entry-level/student framing",
+      "Location outside primary target markets",
+      "English-only role",
+      "Builds transferable enterprise/technical experience"
+    ],
+    "first_seen_at": "2026-11-30T19:51:27.271053+00:00"
+  },
+  {
     "id": "16d7898bbb60abcc95b1",
     "title": "Junior Software Engineer*",
     "company": "VITRONIC Machine Vision GmbH",
@@ -281,32 +307,6 @@
     "first_seen_at": "2026-11-24T22:00:20.623971+00:00"
   },
   {
-    "id": "24f690c78753cab045c4",
-    "title": "Empfangsmitarbeiter (m/w/d) in Teilzeit",
-    "company": "Motel One Leipzig - Nikolaikirche",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-IRXJ08-5RM-S",
-    "description": "Empfangsmitarbeiter/in (Hotel)",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-15",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-11-24T22:00:20.624239+00:00"
-  },
-  {
     "id": "ccf0563a9aa035c7e7bd",
     "title": "Hauswirtschaftshilfe (m/w/d) Teilzeit",
     "company": "ARWA Personaldienstleistungen GmbH Leipzig Nord",
@@ -357,6 +357,32 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-11-24T22:00:20.623761+00:00"
+  },
+  {
+    "id": "da544a6f93931f0f82b7",
+    "title": "Lagermitarbeiter (w/m/d) - Studentenjob/ Teilzeit (8 Std./Woche)",
+    "company": "Ikea Deutschland GmbH & Co KG",
+    "location": "Leuna, Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16971-499547832-S",
+    "description": "Fachkraft - Lagerlogistik",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-30",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-11-30T19:51:38.771709+00:00"
   },
   {
     "id": "ffc7f746f89eee86cfac",
@@ -567,6 +593,32 @@
     "first_seen_at": "2026-11-24T22:00:20.624374+00:00"
   },
   {
+    "id": "1f1f30dfce10bfba896f",
+    "title": "Sachbearbeiter/in Warensteuerung (m/w/d) - Teilzeit",
+    "company": "MEIN FISCHER GmbH & Co.KG",
+    "location": "Taucha Bei Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004085902-S",
+    "description": "Bürokaufmann/-frau",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-30",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-11-30T19:51:36.812342+00:00"
+  },
+  {
     "id": "3f2916d7fb1369b1e864",
     "title": "Steuerfachangestellte (m/w/d) in Voll- oder Teilzeit",
     "company": "Ulrike Mehner & Astrid Nestler Steuerberatung GbR",
@@ -667,6 +719,31 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:20.623905+00:00"
+  },
+  {
+    "id": "24f690c78753cab045c4",
+    "title": "Empfangsmitarbeiter (m/w/d) in Teilzeit",
+    "company": "Motel One Leipzig - Nikolaikirche",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-IRXJ08-5RM-S",
+    "description": "Empfangsmitarbeiter/in (Hotel)",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-15",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-11-24T22:00:20.624239+00:00"
   },
   {
     "id": "7497829b7247e4f62fe4",
