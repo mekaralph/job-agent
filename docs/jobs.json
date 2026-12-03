@@ -1,31 +1,5 @@
 [
   {
-    "id": "86ad1ecaf2ee4046fea1",
-    "title": "AI & Agentic Platform Intern (AI & software engineering sandwich placement year)",
-    "company": "engelhart",
-    "location": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/engelhart/ai-agentic-platform-intern-ai-software-engineering-sandwich-placement-year-london-435228",
-    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Us&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Engelhart was founded in 2013 by BTG Pactual Group as a commodities trading company. Our business model is “asset light” and highly diversified – giving us the ability to adapt effectively and nimbly to changing market conditions. We have assembled successful multidisciplinary teams, leveraging advanced fundamental analysis with deep quantitative and weather research capabilities.&amp;nbsp; Our activities are underpinned by strong risk management practices and by powerful technology and operational excellence. We have exceptional teams with diverse global backgrounds and decades of experience, and are driven by a highly collaborative culture, across products and competencies.&lt;/p&gt; &lt;p&gt;In 2024, Engelhart acquired Trailstone, a global energy trading and technology company. The acquisition provides us with new expertise, analytics and proprietary technology which is being used to provide risk management and optimisation services to help maximise the value of our clients’ renewable power. The acquisition also expanded Engelhart’s capabilities into physical natural gas across North America, a critical fuel to support the energy transition.&lt;/p&gt; &lt;p&gt;Our talented and experienced individuals work together according to its four company values: &lt;strong&gt;Performance, Agility, Collaboration, Entrepreneurship&lt;/strong&gt;.&lt;/p&gt;&lt;/div&gt;&lt;p style=&quot;text-align: center;&quot;&gt;&lt;strong&gt;AI &amp;amp; Agentic Platform Intern (sandwich placement year) – London, UK&lt;br&gt;&lt;/strong&gt;Full Time | 13-month Placement | Hybrid (4+ days on-site)&lt;br&gt;01 July 2027 – 28 July 2028&lt;/p&gt; &lt;p style=&quot;text-align: center;&quot;&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;This 13-month sandwich placement offers a penultimate-year undergraduate the opportunity to gain hands-on experience developing, testing and improving AI agents using Engelhart&#39;s central Agentic AI platform, a strategic, firm-wide initiative led by the Tech Data, AI &amp;amp; UX team. The role provides hands-on exposure to the cutting edge of enterprise AI, working alongside experienced data engineers, architects and quant developers in a live, production-grade environment.&lt;/p&gt; &lt;p&gt;You will work closely with the AI &amp;amp; Data Engineering team to build core agentic infrastructure, integrate tooling via AWS Lambda and MCP servers, develop agent skills, and configure knowledge bases across user, chat, agent, and application contexts. You will explore and evaluate open-source and proprietary connectors within the rapidly evolving LLM and Generative AI ecosystem, and help roll out individual productivity tools such as Microsoft Copilot and Claude Code. All solutions will be hosted securely within Engelhart’s internal network, with models deployed in a dedicated VPC and governed access to firm data, with a strong preference for AWS-native and Bedrock-based architectures.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Please note that to be eligible for consideration, candidates must be enrolled on a sandwich year degree and available to commence their placement in July 2027.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;This will be a full-time role, owning the following &lt;strong&gt;responsibilities&lt;/strong&gt;:&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Assist in the set-up and configuration of core agentic AI infrastructure, including orchestration layers, agent runtimes, and supporting services, deployed securely within Engelhart’s AWS VPC.&lt;/li&gt; &lt;li&gt;Build and maintain agent tooling integrations via AWS Lambda functions and MCP (Model Context Protocol) servers, enabling agents to interact with firm data, APIs, and internal systems.&lt;/li&gt; &lt;li&gt;Develop agent skills and configure knowledge bases, including document stores, vector databases (e.g. Postgres with pgvector, AWS Bedrock Knowledge Bases), and retrieval pipelines for user, chat, agent, and application contexts.&lt;/li&gt; &lt;li&gt;Research, evaluate, and help integrate open-source and proprietary accelerators, connectors, and frameworks into the platform, assessing fitness for purpose in a regulated, IP-sensitive environment.&lt;/li&gt; &lt;li&gt;Support the deployment and end-user adoption of individual AI productivity tools, including Microsoft Copilot and Claude Code, ensuring secure configuration and appropriate access controls within Engelhart’s internal network.&lt;/li&gt; &lt;li&gt;Contribute to technical documentation, architecture diagrams, and internal knowledge sharing on AI tooling, design decisions, and implementation patterns to support team learning and continuity.&lt;/li&gt; &lt;li&gt;Collaborate with technical teams and stakeholders across the business to understand business processes, identify opportunities for AI solutions, gather feedback and translate requirements into practical improvements.&lt;/li&gt; &lt;li&gt;Test and evaluate AI agents against real business use cases, identifying issues, refining prompts and knowledge bases, and validating outputs to improve accuracy, reliability and overall performance.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;About You&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;You are a technically minded and genuinely curious student who is excited about the transformative potential of AI and wants to go beyond surface-level tooling – you want to understand how things work and help build them. You are comfortable navigating ambiguity, energised by fast-moving technology landscapes, and take pride in writing clean, well-structured code. You thrive in collaborative environments and are motivated by the opportunity to contribute to something that has real, visible impact within a live business setting.&lt;/p&gt; &lt;p&gt;The following &lt;strong&gt;education, experiences and skills&lt;/strong&gt; are essential for application:&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Currently studying towards a Computer Science, Software Engineering, AI, Data Science, or related technical undergraduate degree at a UK university, eligible to undertake a full-time 13-month sandwich placement, and available from 01 July 2027.&lt;/li&gt; &lt;li&gt;A genuine passion for AI, Large Language Models, and Generative AI – not just as a user, but with curiosity about how they work and how to build with them.&lt;/li&gt; &lt;li&gt;Proficient in Python, with hands-on experience writing scripts, working with APIs, or building small applications – whether through coursework, personal projects, or hackathons.&lt;/li&gt; &lt;li&gt;Familiarity with cloud concepts or services (preference for AWS), containerisation (Docker), or REST APIs – even if only at an introductory or project level.&lt;/li&gt; &lt;li&gt;A proactive, self-directed learning style – able to research unfamiliar technologies, synthesise documentation, and form a view on trade-offs with limited guidance.&lt;/li&gt; &lt;li&gt;Good communication skills, with the ability to explain technical concepts clearly to both technical and non-technical colleagues, and to work effectively in a small, fast-moving team.&lt;/li&gt; &lt;li&gt;A collaborative, team-oriented mindset, with the confidence to contribute ideas, ask questions, and engage actively with engineers, data scientists, and business users.&lt;/li&gt; &lt;li&gt;An organised approach to work, with attention to detail, a strong sense of ownership, and the ability to manage multiple tasks and priorities in a fast-paced environment.&lt;/li&gt; &lt;li&gt;Comfortable working with ambiguity and rapid change, with the resilience to iterate quickly, adapt to new findings, and thrive in a technology landscape that evolves week to week.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;In addition, the following criteria is not required, but &lt;strong&gt;highly desirable&lt;/strong&gt; for this role:&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Prior exposure to LLM frameworks such as LangChain, LlamaIndex, or similar; experience with vector databases (e.g. pgvector, Pinecone, Chroma); or familiarity with AWS Bedrock, SageMaker, or equivalent managed AI services.&lt;/li&gt; &lt;li&gt;Experience with version control (Git) and basic understanding of CI/CD pipelines or infrastructure-as-code (e.g. AWS CloudFormation, CDK).&lt;/li&gt; &lt;li&gt;Understanding of prompt engineering techniques, retrieval-augmented generation (RAG), or multi-agent system design patterns.&lt;/li&gt; &lt;li&gt;Participation in AI/ML hackathons, open-source contributions, personal projects involving LLMs or automation, or active engagement with the AI development community (e.g. Hugging Face, GitHub, LangChain forums).&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;What we offer&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;25 days of annual holiday entitlement, excluding UK public holidays.&lt;/li&gt; &lt;li&gt;Comprehensive dental, health and life assurance.&lt;/li&gt; &lt;li&gt;9% employer paid pension contributions.&lt;/li&gt; &lt;li&gt;Supplemental benefits including salary sacrifice options and interest free transport season ticket loans.&lt;/li&gt; &lt;li&gt;A hybrid working schedule, with one day per week working remotely.&lt;/li&gt; &lt;li&gt;Access to complimentary drinks and snacks from our two in-office kitchens.&lt;/li&gt; &lt;li&gt;A discounted gym membership for our in-house luxury health club.&lt;/li&gt; &lt;li&gt;Monthly in-office massage sessions.&lt;/li&gt; &lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;em&gt;We believe in inclusivity and are therefore dedicated to ensuring all employees – across gender identity, race, ethnicity, sexual orientation, religion, life experience, background and more – feel welcome and included in the company. We promote diversity because we believe it is essential to our ability to think holistically.&lt;/em&gt;&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt; Find more English Speaking Jobs in United Kingdom on Arbeitnow",
-    "source": "arbeitnow",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "internship",
-    "seniority": "junior",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-01T21:55:30+00:00",
-    "score": 88,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Other European hub — work authorization unverified",
-      "English-only role",
-      "Builds transferable enterprise/technical experience"
-    ],
-    "first_seen_at": "2026-12-02T03:49:45.127923+00:00"
-  },
-  {
     "id": "ae754fbc1c3ddd54b59d",
     "title": "Junior Software Engineer (m/w/d) Fullstack Mietwagen International",
     "company": "CHECK24 Services Personal GmbH",
@@ -102,6 +76,32 @@
     "first_seen_at": "2026-12-02T03:49:48.735493+00:00"
   },
   {
+    "id": "20db9f894676aa7ef8fe",
+    "title": "Junior Software Engineer mit Schwerpunkt Linux (w/m/d) - Defence",
+    "company": "Brunel GmbH",
+    "location": "Bremen, Bremen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12362-TR310519_7720CS-S",
+    "description": "IT-Systemadministrator/in",
+    "source": "bundesagentur",
+    "category": "field",
+    "role_family": "field",
+    "role_type": "entry-level",
+    "seniority": "junior",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-02",
+    "score": 87,
+    "reasons": [
+      "Credible Software Engineer entry point",
+      "Clear entry-level/student framing",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-03T08:33:29.887542+00:00"
+  },
+  {
     "id": "060b9b31b6530e4cb06d",
     "title": "Junior Software Engineer mit Schwerpunkt Big Data (m/w/d) 26039-ICNB01",
     "company": "NG Engineering Consulting GmbH",
@@ -127,32 +127,6 @@
     "first_seen_at": "2026-11-24T22:00:16.572779+00:00"
   },
   {
-    "id": "4c986210802635c7138a",
-    "title": "Application Support Intern (software engineering sandwich placement year)",
-    "company": "engelhart",
-    "location": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/engelhart/application-support-intern-software-engineering-sandwich-placement-year-london-467833",
-    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Us&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Engelhart was founded in 2013 by BTG Pactual Group as a commodities trading company. Our business model is “asset light” and highly diversified – giving us the ability to adapt effectively and nimbly to changing market conditions. We have assembled successful multidisciplinary teams, leveraging advanced fundamental analysis with deep quantitative and weather research capabilities.&amp;nbsp; Our activities are underpinned by strong risk management practices and by powerful technology and operational excellence. We have exceptional teams with diverse global backgrounds and decades of experience, and are driven by a highly collaborative culture, across products and competencies.&lt;/p&gt; &lt;p&gt;In 2024, Engelhart acquired Trailstone, a global energy trading and technology company. The acquisition provides us with new expertise, analytics and proprietary technology which is being used to provide risk management and optimisation services to help maximise the value of our clients’ renewable power. The acquisition also expanded Engelhart’s capabilities into physical natural gas across North America, a critical fuel to support the energy transition.&lt;/p&gt; &lt;p&gt;Our talented and experienced individuals work together according to its four company values: &lt;strong&gt;Performance, Agility, Collaboration, Entrepreneurship&lt;/strong&gt;.&lt;/p&gt;&lt;/div&gt;&lt;p style=&quot;text-align: center;&quot;&gt;&lt;strong&gt;Application Support Intern (Sandwich Placement Student) – London, UK&lt;br&gt;&lt;/strong&gt;Full Time | 13-month Placement | Hybrid (4 days on-site)&lt;br&gt;01 July 2027 – 28 July 2028&lt;/p&gt; &lt;p style=&quot;text-align: center;&quot;&gt;&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;This 13-month sandwich placement offers a penultimate-year undergraduate the opportunity to gain hands-on experience in Application Support within the commodities trading industry. The role provides practical exposure to the systems and applications that underpin a trading-led business, supporting both in-house developed platforms and third-party vendor solutions in a live production environment.&lt;/p&gt; &lt;p&gt;You will work closely with the Application Support team and partner with users across the firm to help investigate, resolve, and prevent system issues. The role is designed to build a strong foundation in application support, incident management, and system troubleshooting, while developing technical, communication, and problem-solving skills in a fast-paced, real-world setting. With structured support and mentoring, you will gain insight into how technology enables trading operations and how IT teams support critical business processes.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Please note that to be eligible for consideration, candidates must be enrolled on a sandwich year degree and available to commence their placement in July 2027.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;This will be a full-time role, owning the following &lt;strong&gt;responsibilities&lt;/strong&gt;:&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Assist with diagnosing, troubleshooting, and resolving application and system issues, including internally developed software and third-party vendor solutions, under the guidance of senior team members.&lt;/li&gt; &lt;li&gt;Log, track, and update incidents, service requests, and enhancements using existing tools and processes, ensuring accurate and timely information is recorded.&lt;/li&gt; &lt;li&gt;Provide regular progress updates to business users and escalate issues appropriately when required.&lt;/li&gt; &lt;li&gt;Support collaboration with internal and external IT teams to help investigate and resolve cross-system issues.&lt;/li&gt; &lt;li&gt;Contribute to maintaining and improving application support documentation, ensuring it is clear, accurate, and up to date.&lt;/li&gt; &lt;li&gt;Support testing activities related to system changes, upgrades, and fixes, following established procedures and best practices.&lt;/li&gt; &lt;li&gt;Learn and apply application support processes, standards, and best practices as part of ongoing development.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;About You&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;You are a curious and analytically minded student with a strong interest in technology, systems, and how applications support critical business processes within a commodities trading environment. You are detail-oriented, enjoy problem-solving, and take pride in delivering reliable support that helps business users work effectively. You are keen to learn, comfortable working as part of a team, and motivated by the opportunity to develop your technical and professional skills in a real-world setting.&lt;/p&gt; &lt;p&gt;The following &lt;strong&gt;education, experiences and skills&lt;/strong&gt; are essential for application:&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Currently studying towards a Computer Science (or related) undergraduate degree and eligible to undertake a full-time, on-site 13-month UK sandwich placement as part of your degree and available from July 2027.&lt;/li&gt; &lt;li&gt;A keen interest in IT systems, application support, and problem-solving in a business environment.&lt;/li&gt; &lt;li&gt;Competent using Structured Query Language (SQL) to work with data.&lt;/li&gt; &lt;li&gt;Competent in debugging or fixing code in languages like Java, Python, Powershell or VBA.&lt;/li&gt; &lt;li&gt;A proactive and curious approach, with a willingness to learn and take initiative when supported.&lt;/li&gt; &lt;li&gt;Good communication and interpersonal skills, with the ability to communicate clearly with colleagues at different levels of seniority and locations.&lt;/li&gt; &lt;li&gt;A collaborative, team-oriented mindset, with a willingness to support others and ask for help when needed.&lt;/li&gt; &lt;li&gt;An organised approach to work, with attention to detail and the ability to manage tasks and priorities effectively.&lt;/li&gt; &lt;li&gt;Flexible and adaptable, with the ability to learn new systems and technologies quickly.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;In addition, the following criteria is not required, but highly desirable for this role:&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Ability to help solve issues, finding both the root cause problem and providing tactical workarounds.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;What we offer&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;25 days of annual holiday entitlement, excluding UK public holidays.&lt;/li&gt; &lt;li&gt;Comprehensive dental, health and life assurance.&lt;/li&gt; &lt;li&gt;9% employer paid pension contributions.&lt;/li&gt; &lt;li&gt;Supplemental benefits including salary sacrifice options and interest free transport season ticket loans.&lt;/li&gt; &lt;li&gt;A hybrid working schedule, with one day per week working remotely.&lt;/li&gt; &lt;li&gt;Access to complimentary drinks and snacks from our two in-office kitchens.&lt;/li&gt; &lt;li&gt;A discounted gym membership for our in-house luxury health club.&lt;/li&gt; &lt;li&gt;Monthly in-office massage sessions.&lt;/li&gt; &lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;em&gt;We believe in inclusivity and are therefore dedicated to ensuring all employees – across gender identity, race, ethnicity, sexual orientation, religion, life experience, background and more – feel welcome and included in the company. We promote diversity because we believe it is essential to our ability to think holistically.&lt;/em&gt;&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt; Find more English Speaking Jobs in United Kingdom on Arbeitnow",
-    "source": "arbeitnow",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "internship",
-    "seniority": "junior",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-01T21:55:30+00:00",
-    "score": 84,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Other European hub — work authorization unverified",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-02T03:49:45.126963+00:00"
-  },
-  {
     "id": "197c827f21d1888c24c6",
     "title": "(Junior) Software Engineer – Distributed Simulation & Interoperability",
     "company": "IABG Industrieanlagen Betriebs-GmbH",
@@ -176,83 +150,6 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:16.572870+00:00"
-  },
-  {
-    "id": "9ba71152ac263906db56",
-    "title": "Graduate Software Engineers & Product Designers - Beyond Sports Alkmaar",
-    "company": "Wearebeyondsports",
-    "location": "Alkmaar",
-    "url": "https://www.arbeitnow.nl/jobs/companies/wearebeyondsports/graduate-software-engineers-product-designers-beyond-sports-alkmaar-376543",
-    "description": "Graduate Software Engineers &amp; Product Designers – Real-Time Sports Technology Beyond Sports Academy 2027 Start date: September 2027 Location: Alkmaar, Netherlands (HQ) Sport moves fast, and the technology behind it moves faster. Real-time data drives live broadcasts. Fans check second-screen apps mid-match. Platforms track every kick, point and lap as it happens. That’s the world of Beyond Sports. About Beyond Sports Beyond Sports was founded in Alkmaar in 2014. We turn live player-tracking data into real-time 3D visualisations, so every position, sprint and pass becomes a virtual version of the match that can be broadcast, streamed or explored. Our Emmy-winning technology has powered some of sport’s most talked-about broadcasts. These include NFL games reimagined as animated worlds and NHL games played out in blocky, game-style environments. Our clients include the NFL, NHL, NBA, Premier League and more. Since 2022 we’ve been part of Sony Sports Technology, You’ll get the energy and ownership of a close-knit studio, backed by the reach and resources of one of the biggest names in entertainment. Our engine works on every screen, from traditional TV to mixed-reality headsets, so your work could reach fans wherever they watch. Who we’re looking for We’re on the lookout for the next generation of engineers and product designers specialising in the following areas. From week one you’ll work alongside experienced engineers and designers on products used across the sports industry, owning real work in your discipline. Mobile development: shipping matchday features for fans on Android and iOS. Backend: building the services and data pipelines that keep live sports information flowing without a hitch. Frontend: turning designs into fast, accessible interfaces that bring live sport to the browser. Machine learning: cleaning and modelling sporting data, then turning it into predictions clients rely on. QA: owning quality across our platforms, from test plans to automation that catches issues before fans do. Product design: researching how fans and clients use our products, and designing what comes next. Art, Unity and Unreal Engine development: creating virtual environments for live sports broadcasting. When you apply, you’ll tell us which of these areas you want to work in, so we can match you with the right team. What we value We’re all about high performance, in our products and in our people. We expect a lot, and we invest a lot in return, with real mentorship from the engineers and designers behind Emmy-winning broadcasts. Our team thrives on curiosity, ownership and helping each other get better. We’re an office-first team working across time zones. Whether you join us in the Netherlands or Hungary, you’ll be part of a wider group that collaborates every day. What strong candidates bring We hire for ability, not just credentials. Show us what you’ve built. Strong candidates typically bring: An excellent degree, bootcamp or standout project experience in their chosen discipline Deep curiosity about how things work, and the confidence to figure things out Evidence of shipping things: apps, projects, portfolios, open-source contributions Strong communication skills, because you’ll work closely with engineers, designers and product teams from day one Comfort with ambiguity, and the drive to learn quickly with the support around you An interest in sport and how technology changes the way fans experience it (a bonus, not essential) Start date: September 2027 Location: Alkmaar, Netherlands (HQ) or Budapest, Hungary Sound interesting? We’d love to hear from you. Applications close on Monday, 7 December 2026. Find more English Speaking Jobs in Netherlands on Arbeitnow",
-    "source": "arbeitnow",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "entry-level",
-    "seniority": "junior",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-02T00:40:11+00:00",
-    "score": 83,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Location outside primary target markets",
-      "English-only role",
-      "Builds transferable enterprise/technical experience"
-    ],
-    "first_seen_at": "2026-12-02T03:49:45.171067+00:00"
-  },
-  {
-    "id": "16d7898bbb60abcc95b1",
-    "title": "Junior Software Engineer*",
-    "company": "VITRONIC Machine Vision GmbH",
-    "location": "Bruchsal, Baden Wuerttemberg, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003927383-S",
-    "description": "Softwareentwickler/in",
-    "source": "bundesagentur",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "entry-level",
-    "seniority": "junior",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-10-28",
-    "score": 83,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:16.572553+00:00"
-  },
-  {
-    "id": "011b3d5fe6f68a502214",
-    "title": "Software Engineer Internship (2027 Start)",
-    "company": "Optiverus",
-    "location": "London",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/software-engineer-internship-2027-start-london-161208",
-    "description": "&lt;p data-renderer-start-pos=&quot;29&quot;&gt;&amp;nbsp;&lt;/p&gt; &lt;p data-local-id=&quot;6618a4c09482&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot; data-pm-slice=&quot;1 1 []&quot;&gt;As a Software Engineering Intern, you will work side-by-side with your mentor and teammates to build software for Optiver’s real-time trading environment. You will work on&amp;nbsp;&lt;a href=&quot;https://www.optiver.com/join-us/stories/real-projects-real-impact-amsterdam-summer-tech-internship/&quot; data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;link&quot;&gt;&lt;u data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;underline&quot;&gt;projects&lt;/u&gt;&lt;/a&gt; that further develop and optimize our systems, testing and shipping code with guidance from experienced engineers and seeing how your work performs in production. In our business, where markets are always evolving, each day brings new engineering problems shaped by live conditions, performance requirements and system reliability.&lt;/p&gt; &lt;p data-local-id=&quot;6618a4c09482&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot; data-pm-slice=&quot;1 1 []&quot;&gt;Optiver is building with cutting edge AI technology in the most competitive, data rich landscapes in the world: financial markets. That means no two days are the same, and every day brings new, exciting technical challenges to solve.&lt;/p&gt; &lt;p data-local-id=&quot;e71efb55c8b9&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;&lt;strong data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;strong&quot;&gt;What you’ll do&lt;/strong&gt;&lt;/p&gt; &lt;p data-local-id=&quot;8afd6ffe29a0&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;During the ten-week internship, you will be mentored by Optiver engineers, play a key role in advancing our world-class trading systems and work on projects that push the boundaries of performance and efficiency. You will:&lt;/p&gt; &lt;ul class=&quot;ak-ul&quot; data-local-id=&quot;514e5e2c-2980-4193-ba6d-508c3f44edb6&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;bulletList&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;li data-local-id=&quot;dff1cc03-cbf1-4a5b-9422-b191262a2a98&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;listItem&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;p data-local-id=&quot;9cd8c58e269a&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;Build a strong foundation in trading fundamentals, from theoretical concepts and financial markets to strategies and the technology that supports them&lt;/p&gt; &lt;/li&gt; &lt;li data-local-id=&quot;a86da618-d5c5-4001-a928-9fbe3de87832&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;listItem&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;p data-local-id=&quot;f21fa1514da3&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;Work closely with senior engineers and traders to design, develop, test, and ship your code to production&lt;/p&gt; &lt;/li&gt; &lt;li data-local-id=&quot;da489c30-a1e3-44f9-8256-92296dfe6a39&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;listItem&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;p data-local-id=&quot;d0b1254a72a3&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;Tackle complex, real-world problems to enhance your critical thinking and problem-solving skills&lt;/p&gt; &lt;/li&gt; &lt;li data-local-id=&quot;15cfdbcc-410e-48a2-91c4-068b27943eb6&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;listItem&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;p data-local-id=&quot;d5d7a4a71570&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;Learn how engineers collaborate with traders and researchers to understand requirements, respond to feedback and improve systems quickly&lt;/p&gt; &lt;/li&gt; &lt;/ul&gt; &lt;p data-local-id=&quot;552233c42154&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;Based on your performance during the internship, you could receive an offer to join our firm full-time after your studies, in either our London or Amsterdam office.&lt;/p&gt; &lt;p data-local-id=&quot;17cb781dde04&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;&lt;strong data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;strong&quot;&gt;What you’ll get&lt;/strong&gt;&lt;/p&gt; &lt;p data-local-id=&quot;ac017d07124a&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;You’ll join a culture of collaboration and excellence, where you’ll be surrounded by curious thinkers and creative problem solvers. Motivated by a passion for continuous improvement, you’ll thrive in a supportive, high-performing environment alongside talented colleagues, working collectively to tackle the toughest problems in the financial markets.&lt;/p&gt; &lt;p data-local-id=&quot;e3ab45fc48fd&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;In addition, you’ll receive:&lt;/p&gt; &lt;ul class=&quot;ak-ul&quot; data-local-id=&quot;daf8fa83-8083-4248-a62e-547eda7ad247&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;bulletList&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;li data-local-id=&quot;34ea4bfe-4d25-440d-bbd6-2d3838ebe553&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;listItem&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;p data-local-id=&quot;ceb1f6a7a16d&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;A highly competitive internship compensation package and accommodation included&lt;/p&gt; &lt;/li&gt; &lt;li data-local-id=&quot;664b46bb-d7b6-4ee5-996b-8a66e725e708&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;listItem&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;p data-local-id=&quot;d168de618af2&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;Extensive office perks, including breakfast and lunch and world-class barista coffee.&lt;/p&gt; &lt;/li&gt; &lt;li data-local-id=&quot;22bc1ab2-ce44-4729-8d79-54607d29696e&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;listItem&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;p data-local-id=&quot;d079a8620269&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;The opportunity to participate in sports and leisure activities, along with social events&lt;/p&gt; &lt;/li&gt; &lt;/ul&gt; &lt;p data-local-id=&quot;c8780453dbe6&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;&amp;nbsp;&lt;/p&gt; &lt;p data-local-id=&quot;bb2d211e8cba&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;&lt;strong data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;strong&quot;&gt;Who you are&lt;/strong&gt;&lt;/p&gt; &lt;ul class=&quot;ak-ul&quot; data-local-id=&quot;2e05bb9f-0140-4c79-9bf8-50f147104fe5&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;bulletList&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;li data-local-id=&quot;e7d32e4f-4843-4160-bb5f-be63b644451b&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;listItem&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;p data-local-id=&quot;23b57a94abd6&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;Penultimate-year student in Computer Science, Computer Engineering or equivalent, with the ability to work full time upon graduation in 2028&lt;/p&gt; &lt;/li&gt; &lt;li data-local-id=&quot;e523b8c9-a79f-461e-b702-c0eb9a1536eb&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;listItem&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;p data-local-id=&quot;46546cb91130&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;Passionate for clean code, simple, well-architected systems and continuous improvement&lt;/p&gt; &lt;/li&gt; &lt;li data-local-id=&quot;b7731ed4-ff09-49a4-b291-0a0586ff7280&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;listItem&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;p data-local-id=&quot;b92afad71330&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;Proficient in industry-standard coding languages such as C++, Python, or Java, with a strong understanding of underlying computer architecture and system operations&lt;/p&gt; &lt;/li&gt; &lt;li data-local-id=&quot;6af03f5c-057d-462e-8837-d25436a87435&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;listItem&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;p data-local-id=&quot;f4ea472b206f&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;Have an entrepreneurial attitude and an interest in the financial industry&lt;/p&gt; &lt;/li&gt; &lt;li data-local-id=&quot;699d07ef-a556-41e1-809a-3f5f8e61f7dd&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;listItem&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;p data-local-id=&quot;387f48822324&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;An analytical mindset and strong problem-solving skills&lt;/p&gt; &lt;/li&gt; &lt;li data-local-id=&quot;334ff3e4-849c-4424-988c-12c226e3073e&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;listItem&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;p data-local-id=&quot;55717c08ffd0&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;Able to work closely with other engineers, traders and business operations&lt;/p&gt; &lt;/li&gt; &lt;li data-local-id=&quot;0efd1581-2ec1-40e6-b54b-2763f1b9b6b0&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;listItem&quot; data-prosemirror-node-block=&quot;true&quot;&gt; &lt;p data-local-id=&quot;0b117339222e&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;Applicants must have the right to work in the UK for the full duration of the London Summer 2027 Internship. For this internship, Optiver is unable to provide visa sponsorship, visa extension support, or other immigration support. Any offer will be conditional on satisfactory right-to-work verification before the internship begins&lt;/p&gt; &lt;/li&gt; &lt;/ul&gt; &lt;p data-local-id=&quot;5b08d69496c1&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;&amp;nbsp;&lt;/p&gt; &lt;p data-local-id=&quot;5b082e816f3c&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;&lt;strong data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;strong&quot;&gt;How to Apply: &lt;/strong&gt;&lt;br data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;hardBreak&quot; data-prosemirror-node-inline=&quot;true&quot;&gt;Apply directly via the form below for the position of Software Engineer Intern. Please provide us with a CV in English. Unfortunately we cannot accept applications via email for data protection reasons.&lt;br data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;hardBreak&quot; data-prosemirror-node-inline=&quot;true&quot;&gt;If your application is selected to proceed to the next round, you will be required to complete online assessments. By submitting your application you are confirming that you will be able to take the assessment within 7 days.&lt;br data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;hardBreak&quot; data-prosemirror-node-inline=&quot;true&quot;&gt;Kindly note that we do not require any assistance from third-parties including agencies in the recruitment of this role. If you have any questions feel free to contact our Recruitment team via the &lt;a href=&quot;https://optiver.com/contact-eu-recruitment&quot; data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;link&quot;&gt;&lt;u data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;underline&quot;&gt;contact form&lt;/u&gt;&lt;/a&gt;&lt;/p&gt; &lt;p data-local-id=&quot;7e1e62446af6&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;&amp;nbsp;&lt;/p&gt; &lt;p data-local-id=&quot;4a5d06157788&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;&lt;strong data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;strong&quot;&gt;Diversity statement&lt;/strong&gt;&lt;/p&gt; &lt;p data-local-id=&quot;5bb734445dec&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;Optiver is committed to &lt;a href=&quot;https://optiver.com/diversity-statement/&quot; data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;link&quot;&gt;&lt;u data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;underline&quot;&gt;diversity and inclusion&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt; &lt;p data-local-id=&quot;dd992b2ad2f5&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;We encourage applications from candidates from any and all backgrounds, and we welcome requests for reasonable adjustments during the process to ensure that you can best demonstrate your abilities. Please let us know if you would like to request any reasonable adjustments by contacting the Recruitment team &lt;a href=&quot;https://optiver.com/contact-eu-recruitment/&quot; data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;link&quot;&gt;&lt;u data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;underline&quot;&gt;via the contact form&lt;/u&gt;&lt;/a&gt;, selecting &quot;Reasonable Adjustments&quot; as the subject of your inquiry.&lt;/p&gt; &lt;p data-local-id=&quot;fde057a4b823&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;For answers to some of our most frequently asked questions, refer to our &lt;a href=&quot;https://www.optiver.com/join-us/stories/optiver-europe-recruitment-faq/&quot; data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;link&quot;&gt;&lt;u data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;underline&quot;&gt;FAQs&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt; &lt;p data-local-id=&quot;7bc4edb2a79a&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;For applicants based in India, our entry route is via the placement office internship hiring season (July/August).&lt;/p&gt; &lt;p data-local-id=&quot;ad9362455f71&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot;&gt;&lt;strong data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;strong&quot;&gt;Optiver has a global application re-apply policy for our intern and graduate roles. If you have completed an online assessment or interviewed for a technology graduate or internship role at any Optiver location in the past 8 months, please note that you are not yet eligible to reapply. We welcome you to re-apply after the 8-month cool off period.&amp;nbsp;&lt;/strong&gt;&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;29&quot;&gt;&amp;nbsp;&lt;/p&gt; Find Jobs in United Kingdom on Arbeitnow",
-    "source": "arbeitnow",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "internship",
-    "seniority": "junior",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-01T18:55:29+00:00",
-    "score": 82,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Other European hub — work authorization unverified",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-02T03:49:45.138560+00:00"
   },
   {
     "id": "171ed3bec1b81e23f4dc",
@@ -307,6 +204,32 @@
     "first_seen_at": "2026-11-26T17:27:25.190269+00:00"
   },
   {
+    "id": "b71f7061fe2bdc4b652c",
+    "title": "Anlagenkontrolleur / Aufzugswärter (m/w/d) – Minijob",
+    "company": "Bosse Facility und Industrie Service GmbH Bosse Industrie",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004101014-S",
+    "description": "Hausmeister/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-02",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-03T08:33:31.682017+00:00"
+  },
+  {
     "id": "5af477b32279fca99fa1",
     "title": "Aushilfe Lager",
     "company": "Theodora Kontodimou",
@@ -331,32 +254,6 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-11-26T17:27:28.070596+00:00"
-  },
-  {
-    "id": "185041cb7444a9f6d99f",
-    "title": "Aushilfe/Minijob im Verkauf (m/w/d)",
-    "company": "Media-Saturn Deutschland GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18019-202233-S",
-    "description": "Kaufmann/-frau - Einzelhandel (Elektrogeräte)",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-18",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-11-24T22:00:18.548583+00:00"
   },
   {
     "id": "4122b3239c3ed6e16840",
@@ -409,6 +306,58 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-11-24T22:00:20.624239+00:00"
+  },
+  {
+    "id": "d363e3a0355210d9cb46",
+    "title": "Ferrero Warenverräumung / Regalpflege / Merchandising (m/w/d) Minijob",
+    "company": "TMS Trademarketing Service GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16287-tmstr716115_1-S",
+    "description": "Helfer/in - Verkauf",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-03",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-03T08:33:31.682726+00:00"
+  },
+  {
+    "id": "6477e12f7a2e493265e7",
+    "title": "Hausmeister Minijob (m/w/d) für gewerbliches Objekt",
+    "company": "anndora GmbH",
+    "location": "Halle (Saale), Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004100929-S",
+    "description": "Hausmeister/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-02",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-03T08:33:31.683095+00:00"
   },
   {
     "id": "ccf0563a9aa035c7e7bd",
@@ -645,6 +594,32 @@
     "first_seen_at": "2026-11-24T22:00:18.549600+00:00"
   },
   {
+    "id": "029269306a3803296873",
+    "title": "Minijob Hausmeister (m/w/d)",
+    "company": "Hanke Christoph",
+    "location": "Halle (Saale), Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208887767-S",
+    "description": "Hausmeister/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-02",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-03T08:33:31.682183+00:00"
+  },
+  {
     "id": "5def9a09aac676c266d2",
     "title": "Minijob Hausmeister (m/w/d)",
     "company": "Ralf Gläser",
@@ -697,6 +672,32 @@
     "first_seen_at": "2026-11-24T22:00:18.547634+00:00"
   },
   {
+    "id": "7b462cea6a81c22be973",
+    "title": "Minijob Reinigungskraft (m/w/d)",
+    "company": "Fitness 59 Activ Halle GmbH",
+    "location": "Halle (Saale), Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004091926-S",
+    "description": "Helfer/in - Reinigung",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-01",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-03T08:33:31.682228+00:00"
+  },
+  {
     "id": "73fbbca6320562ecece2",
     "title": "Modeberater/in (m/w/d) Voll- und Teilzeit",
     "company": "MEIN FISCHER GmbH & Co.KG",
@@ -721,58 +722,6 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-12-02T03:49:52.208941+00:00"
-  },
-  {
-    "id": "6041ddedfbf2aa4301fa",
-    "title": "Notfallsanitäter*in auf geringfügiger Basis (Minijob)",
-    "company": "Falck Notfallrettung und Krankentransport GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16719-0068963021-S",
-    "description": "Notfallsanitäter/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-25",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-11-25T17:43:28.335022+00:00"
-  },
-  {
-    "id": "a379adaa6964ca8dc146",
-    "title": "Pflegefachassistenz (m/w/d) in Teilzeit",
-    "company": "Pflege mit Herz Leipzig",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5012469918-S",
-    "description": "Pflegeassistent/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-27",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-11-27T17:06:14.802181+00:00"
   },
   {
     "id": "94cb785cbd9eed5d5aa8",
@@ -827,38 +776,12 @@
     "first_seen_at": "2026-11-24T22:00:20.624374+00:00"
   },
   {
-    "id": "fa2419333b9cc7c5aebf",
-    "title": "Reinigungskraft (m/w/d) auf Minijob-Basis",
-    "company": "Fitness 59 Activ Halle GmbH",
-    "location": "Halle (Saale), Sachsen Anhalt, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004091926-S",
-    "description": "Helfer/in - Reinigung",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-01",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-02T03:49:50.610955+00:00"
-  },
-  {
-    "id": "1f1f30dfce10bfba896f",
-    "title": "Sachbearbeiter/in Warensteuerung (m/w/d) - Teilzeit",
-    "company": "MEIN FISCHER GmbH & Co.KG",
-    "location": "Taucha Bei Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004085902-S",
-    "description": "Bürokaufmann/-frau",
+    "id": "1ba5ca6fc06984f4d661",
+    "title": "Verkäufer in Teilzeit (m/w/d)",
+    "company": "mister*lady GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004101403-S",
+    "description": "Verkäufer/in",
     "source": "bundesagentur",
     "category": "part-time",
     "role_family": "part-time",
@@ -867,7 +790,7 @@
     "employer_category": "Core",
     "language_requirement": "open",
     "remote": false,
-    "published_at": "2026-11-30",
+    "published_at": "2026-12-02",
     "score": 74,
     "reasons": [
       "Credible Part-time & Minijob entry point",
@@ -876,7 +799,7 @@
       "English-only role",
       "Recently posted"
     ],
-    "first_seen_at": "2026-11-30T19:51:36.812342+00:00"
+    "first_seen_at": "2026-12-03T08:33:33.488022+00:00"
   },
   {
     "id": "509b17c176c2229b598b",
@@ -902,6 +825,31 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:24.158503+00:00"
+  },
+  {
+    "id": "185041cb7444a9f6d99f",
+    "title": "Aushilfe/Minijob im Verkauf (m/w/d)",
+    "company": "Media-Saturn Deutschland GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18019-202233-S",
+    "description": "Kaufmann/-frau - Einzelhandel (Elektrogeräte)",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-18",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-11-24T22:00:18.548583+00:00"
   },
   {
     "id": "47bc712939eafb60bef8",
@@ -979,131 +927,6 @@
     "first_seen_at": "2026-11-24T22:00:20.624045+00:00"
   },
   {
-    "id": "63452aec3ef1ef86f88e",
-    "title": "Minijob / Aushilfe Kasse (m/w/d)",
-    "company": "POCO Einrichtungsmärkte GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004000315-S",
-    "description": "Kassierer/in (Handel)",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-11",
-    "score": 72,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:18.548204+00:00"
-  },
-  {
-    "id": "4e999c063e48097df7c2",
-    "title": "Minijob / Aushilfe Lager (m/w/d)",
-    "company": "POCO Einrichtungsmärkte GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004000421-S",
-    "description": "Fachkraft - Lagerlogistik",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-11",
-    "score": 72,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:18.548292+00:00"
-  },
-  {
-    "id": "4938a4cdf72401c9a644",
-    "title": "Minijob / Aushilfe Verkauf (m/w/d)",
-    "company": "POCO Einrichtungsmärkte GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004000368-S",
-    "description": "Helfer/in - Verkauf",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-11",
-    "score": 72,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:18.548116+00:00"
-  },
-  {
-    "id": "a2e5c08b5bf30b1adcb0",
-    "title": "Minijob als Exam. Pflegekraft (m/w/d)",
-    "company": "tempora Personalservice GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003946955-S",
-    "description": "Altenpfleger/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-02",
-    "score": 72,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:18.548025+00:00"
-  },
-  {
-    "id": "3f2916d7fb1369b1e864",
-    "title": "Steuerfachangestellte (m/w/d) in Voll- oder Teilzeit",
-    "company": "Ulrike Mehner & Astrid Nestler Steuerberatung GbR",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004027599-S",
-    "description": "Steuerfachangestellte/r",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-17",
-    "score": 72,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:20.623831+00:00"
-  },
-  {
     "id": "81bd84b6a51c7dfc779e",
     "title": "Zahntechniker (m/w/d) in Teilzeit / Vollzeit",
     "company": "biodentis GmbH",
@@ -1127,31 +950,6 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:20.624569+00:00"
-  },
-  {
-    "id": "1091f1ad9392f94fbd7f",
-    "title": "Aushilfe im Verkauf Minijob (m/w/d)",
-    "company": "Lidl Dienstleistung GmbH & Co. KG",
-    "location": "Meuselwitz, Thüringen, Thueringen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-c69a967be6f10e34-S",
-    "description": "Helfer/in - Verkauf",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-09-29",
-    "score": 70,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:24.158577+00:00"
   },
   {
     "id": "ef9edcdf892a7bda4296",
@@ -1454,6 +1252,31 @@
     "first_seen_at": "2026-11-24T22:00:18.548682+00:00"
   },
   {
+    "id": "a2e5c08b5bf30b1adcb0",
+    "title": "Minijob als Exam. Pflegekraft (m/w/d)",
+    "company": "tempora Personalservice GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003946955-S",
+    "description": "Altenpfleger/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-02",
+    "score": 70,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-11-24T22:00:18.548025+00:00"
+  },
+  {
     "id": "09f8848a10b3f08403c3",
     "title": "Minijob Aushilfsverkäufer (m/w/d)",
     "company": "mister*lady GmbH",
@@ -1602,6 +1425,31 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:18.547917+00:00"
+  },
+  {
+    "id": "6e46ec7933a33bd8ff2d",
+    "title": "Teamassistenz in Voll- oder Teilzeit (m/w/d)",
+    "company": "Baker Tilly Holding GmbH Wirtschaftsprüfungs- gesellschaft",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003880947-S",
+    "description": "Büroassistent/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-10-20",
+    "score": 70,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-03T08:33:33.488731+00:00"
   },
   {
     "id": "d49a4e6d5c52685786bc",
