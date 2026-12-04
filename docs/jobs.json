@@ -230,6 +230,58 @@
     "first_seen_at": "2026-12-03T08:33:31.682017+00:00"
   },
   {
+    "id": "690db021b6be5dcfd333",
+    "title": "Aushilfe für die Warenverräumung (w/m/d) 5 Std./Wo. in 06237 Leuna",
+    "company": "dm-drogerie markt GmbH + Co. KG",
+    "location": "Leuna, Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20874-joblocal_a44a02d8-c-S",
+    "description": "Lager- und Transportarbeiter/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-04",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-04T15:34:10.089054+00:00"
+  },
+  {
+    "id": "7b8efe40efaa5de48b8a",
+    "title": "Aushilfe im Verkauf Minijob (m/w/d)",
+    "company": "Lidl Dienstleistung GmbH & Co. KG",
+    "location": "Böhlen Bei Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-b2b03273a8fa4140-S",
+    "description": "Helfer/in - Verkauf",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-04",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-04T15:34:04.359136+00:00"
+  },
+  {
     "id": "5af477b32279fca99fa1",
     "title": "Aushilfe Lager",
     "company": "Theodora Kontodimou",
@@ -334,21 +386,21 @@
     "first_seen_at": "2026-12-03T08:33:31.682726+00:00"
   },
   {
-    "id": "6477e12f7a2e493265e7",
-    "title": "Hausmeister Minijob (m/w/d) für gewerbliches Objekt",
-    "company": "anndora GmbH",
-    "location": "Halle (Saale), Sachsen Anhalt, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004100929-S",
-    "description": "Hausmeister/in",
+    "id": "e6e2e5cc62d5c9bb378b",
+    "title": "Filialleiterin / Store Manager (m/w/d)  Vollzeit oder Teilzeit - Einzelhandel / Fashion",
+    "company": "Liberty Damenmoden GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17314-0069180767-S",
+    "description": "Verkäufer/in",
     "source": "bundesagentur",
     "category": "part-time",
     "role_family": "part-time",
-    "role_type": "minijob",
+    "role_type": "part-time",
     "seniority": "neutral",
     "employer_category": "Core",
     "language_requirement": "open",
     "remote": false,
-    "published_at": "2026-12-02",
+    "published_at": "2026-12-04",
     "score": 74,
     "reasons": [
       "Credible Part-time & Minijob entry point",
@@ -357,7 +409,7 @@
       "English-only role",
       "Recently posted"
     ],
-    "first_seen_at": "2026-12-03T08:33:31.683095+00:00"
+    "first_seen_at": "2026-12-04T15:34:06.189106+00:00"
   },
   {
     "id": "ccf0563a9aa035c7e7bd",
@@ -566,32 +618,6 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-11-24T22:00:18.547546+00:00"
-  },
-  {
-    "id": "8d3756b26611f9b05c37",
-    "title": "Minijob Aushilfe im Lager (m/w/d)",
-    "company": "anndora GmbH",
-    "location": "Halle (Saale), Sachsen Anhalt, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004063390-S",
-    "description": "Helfer/in - Lagerwirtschaft, Transport",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-24",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-11-24T22:00:18.549600+00:00"
   },
   {
     "id": "029269306a3803296873",
@@ -875,31 +901,6 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:20.623905+00:00"
-  },
-  {
-    "id": "7497829b7247e4f62fe4",
-    "title": "Kinderkrankenschwester (m/w/d) Teilzeit",
-    "company": "PERSO PLANKONTOR GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-G5GISUX8YA0MLIHG-S",
-    "description": "Pflegefachmann/-frau (Gesundheits- und Kinderkrankenpflege)",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-04",
-    "score": 72,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:20.624439+00:00"
   },
   {
     "id": "f796c35d596fa7007bde",
