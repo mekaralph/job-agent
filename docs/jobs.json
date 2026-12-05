@@ -127,31 +127,6 @@
     "first_seen_at": "2026-11-24T22:00:16.572779+00:00"
   },
   {
-    "id": "197c827f21d1888c24c6",
-    "title": "(Junior) Software Engineer – Distributed Simulation & Interoperability",
-    "company": "IABG Industrieanlagen Betriebs-GmbH",
-    "location": "Ottobrunn, Bayern, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003881160-S",
-    "description": "Softwareentwickler/in",
-    "source": "bundesagentur",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "entry-level",
-    "seniority": "junior",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-10-20",
-    "score": 83,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:16.572870+00:00"
-  },
-  {
     "id": "171ed3bec1b81e23f4dc",
     "title": "Altenpflegehelfer (m/w/d) Teilzeit",
     "company": "PERSO PLANKONTOR GmbH",
@@ -306,6 +281,32 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-11-26T17:27:28.070596+00:00"
+  },
+  {
+    "id": "ed11b1be71a0bf79c068",
+    "title": "Aushilfe Logistik (m/w/d) Lager & Logistik",
+    "company": "ARWA Personaldienstleistungen GmbH",
+    "location": "Halle (Saale), Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14385-417-2665939-26-S",
+    "description": "Helfer/in - Gastgewerbe",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-04",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-05T16:01:47.623345+00:00"
   },
   {
     "id": "4122b3239c3ed6e16840",
@@ -540,32 +541,6 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-11-27T17:06:12.754623+00:00"
-  },
-  {
-    "id": "57edb875ae7b1af4d8e4",
-    "title": "Minijob / Aushilfe Holzzuschnitt (m/w/d)",
-    "company": "toom Baumarkt GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1463635-14771-1-S",
-    "description": "Helfer/in - Holz, Flechtwaren",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-20",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-11-24T22:00:18.548484+00:00"
   },
   {
     "id": "26b313c4bb0a39600e9b",
@@ -828,31 +803,6 @@
     "first_seen_at": "2026-12-03T08:33:33.488022+00:00"
   },
   {
-    "id": "509b17c176c2229b598b",
-    "title": "Aushilfe Logistik (m/w/d) Teilzeit",
-    "company": "ARWA Personaldienstleistungen GmbH",
-    "location": "Halle (Saale), Sachsen Anhalt, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14385-417-2656001-26-S",
-    "description": "Helfer/in - Gastgewerbe",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-12",
-    "score": 72,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:24.158503+00:00"
-  },
-  {
     "id": "185041cb7444a9f6d99f",
     "title": "Aushilfe/Minijob im Verkauf (m/w/d)",
     "company": "Media-Saturn Deutschland GmbH",
@@ -926,6 +876,31 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:20.624045+00:00"
+  },
+  {
+    "id": "57edb875ae7b1af4d8e4",
+    "title": "Minijob / Aushilfe Holzzuschnitt (m/w/d)",
+    "company": "toom Baumarkt GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1463635-14771-1-S",
+    "description": "Helfer/in - Holz, Flechtwaren",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-20",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-11-24T22:00:18.548484+00:00"
   },
   {
     "id": "81bd84b6a51c7dfc779e",
@@ -1251,6 +1226,31 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:18.548682+00:00"
+  },
+  {
+    "id": "bebdd6b09b17dff6a104",
+    "title": "Minijob / Aushilfe Garten (m/w/d)",
+    "company": "toom Baumarkt GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1438849-14771-1-S",
+    "description": "Einzelhandelskaufmann/-frau",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-08-12",
+    "score": 70,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-05T16:01:43.008532+00:00"
   },
   {
     "id": "a2e5c08b5bf30b1adcb0",
