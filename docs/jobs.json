@@ -179,6 +179,32 @@
     "first_seen_at": "2026-12-03T08:33:31.682017+00:00"
   },
   {
+    "id": "7f6c663e8eeac083d104",
+    "title": "Assistenz offener Seniorentreff in Teilzeit (m/w/d)",
+    "company": "Malteser Hilfsdienst gGmbH Bundesgeschäftsstelle Köln",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15054-0015348:01-S",
+    "description": "Büroassistent/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-09",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-09T21:56:36.135661+00:00"
+  },
+  {
     "id": "690db021b6be5dcfd333",
     "title": "Aushilfe für die Warenverräumung (w/m/d) 5 Std./Wo. in 06237 Leuna",
     "company": "dm-drogerie markt GmbH + Co. KG",
@@ -335,12 +361,12 @@
     "first_seen_at": "2026-12-07T20:24:32.995282+00:00"
   },
   {
-    "id": "781c3ffa547c75ef8801",
-    "title": "Dozent (w/m/d) für E-Commerce in Teilzeit am Umschulungsstandort (30h)",
-    "company": "Karriere Tutor GmbH",
+    "id": "1d38b1dfd740c797406d",
+    "title": "Dialyseassistenz (m/w/d) in Vollzeit / Teilzeit",
+    "company": "Nierenzentrum Leipzig",
     "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004117943-S",
-    "description": "Lehrer/in/Dozent/in - Erwachsenenbildung",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12688-REG-45188-RJA-S",
+    "description": "Pflegefachmann/-frau (Ausbildung)",
     "source": "bundesagentur",
     "category": "part-time",
     "role_family": "part-time",
@@ -349,7 +375,7 @@
     "employer_category": "Core",
     "language_requirement": "open",
     "remote": false,
-    "published_at": "2026-12-07",
+    "published_at": "2026-12-09",
     "score": 74,
     "reasons": [
       "Credible Part-time & Minijob entry point",
@@ -358,15 +384,15 @@
       "English-only role",
       "Recently posted"
     ],
-    "first_seen_at": "2026-12-07T20:24:32.995861+00:00"
+    "first_seen_at": "2026-12-09T21:56:36.135067+00:00"
   },
   {
-    "id": "ccf0563a9aa035c7e7bd",
-    "title": "Hauswirtschaftshilfe (m/w/d) Teilzeit",
-    "company": "ARWA Personaldienstleistungen GmbH Leipzig Nord",
+    "id": "5d020191188920d07995",
+    "title": "Gesundheits- und Krankenpflegehelfer (m/w/d) Teilzeit",
+    "company": "PERSO PLANKONTOR GmbH",
     "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14385-542-2661619-26-S",
-    "description": "Helfer/in - Hauswirtschaft",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-TD93MAFWCE68AU2Q-S",
+    "description": "Gesundheits- und Krankenpflegehelfer/in",
     "source": "bundesagentur",
     "category": "part-time",
     "role_family": "part-time",
@@ -375,7 +401,7 @@
     "employer_category": "Core",
     "language_requirement": "open",
     "remote": false,
-    "published_at": "2026-11-24",
+    "published_at": "2026-12-09",
     "score": 74,
     "reasons": [
       "Credible Part-time & Minijob entry point",
@@ -384,7 +410,7 @@
       "English-only role",
       "Recently posted"
     ],
-    "first_seen_at": "2026-11-24T22:00:20.623672+00:00"
+    "first_seen_at": "2026-12-09T21:56:36.135017+00:00"
   },
   {
     "id": "c9306980cb244d722b09",
@@ -411,6 +437,58 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-12-02T03:49:52.209067+00:00"
+  },
+  {
+    "id": "ee87c9a5b722b696bd74",
+    "title": "Krankenpfleger (m/w/d) - Teilzeit",
+    "company": "PERSO PLANKONTOR GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-O1FDNVOZCU5OOJXF-S",
+    "description": "Gesundheits- und Krankenpfleger/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-09",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-09T21:56:36.134864+00:00"
+  },
+  {
+    "id": "abe209ba6926e1fe639f",
+    "title": "Kundenberater Telekommunikation 2nd Level in Teilzeit (m/w/d)",
+    "company": "ellio",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-39f27106-4954-4a38--S",
+    "description": "Servicefachkraft - Dialogmarketing",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-09",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-09T21:56:36.135610+00:00"
   },
   {
     "id": "da544a6f93931f0f82b7",
@@ -651,7 +729,7 @@
     "title": "Modeberater/in (m/w/d) Voll- und Teilzeit",
     "company": "MEIN FISCHER GmbH & Co.KG",
     "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004095947-S",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004135988-S",
     "description": "Einzelhandelskaufmann/-frau",
     "source": "bundesagentur",
     "category": "part-time",
@@ -661,7 +739,7 @@
     "employer_category": "Core",
     "language_requirement": "open",
     "remote": false,
-    "published_at": "2026-12-01",
+    "published_at": "2026-12-09",
     "score": 74,
     "reasons": [
       "Credible Part-time & Minijob entry point",
@@ -671,32 +749,6 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-12-02T03:49:52.208941+00:00"
-  },
-  {
-    "id": "94cb785cbd9eed5d5aa8",
-    "title": "Pflegefachkraft (m/w/d) Teilzeit",
-    "company": "PERSO PLANKONTOR GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-81HFBISQSB0TUT7Q-S",
-    "description": "Altenpfleger/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-24",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-11-24T22:00:20.623457+00:00"
   },
   {
     "id": "d6ca4ddaec3f3c98224f",
@@ -725,58 +777,6 @@
     "first_seen_at": "2026-11-24T22:00:20.624374+00:00"
   },
   {
-    "id": "850b0509c24f14597e5e",
-    "title": "Physiotherapeut (m/w/d) – Teilzeit oder Vollzeit – Leipzig Zentrum",
-    "company": "Physiotherapiepraxis Panzer GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004123270-S",
-    "description": "Physiotherapeut/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-07",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-07T20:24:32.995578+00:00"
-  },
-  {
-    "id": "fd73ae1a038c2ef57958",
-    "title": "Reinigungskraft (m/w/d) Krankenhaus JVA | Minijob Wochenende",
-    "company": "WISAG Job & Karriere GmbH & Co. KG",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6a92d001-S",
-    "description": "Gebäudereiniger/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-08",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-08T19:14:03.170549+00:00"
-  },
-  {
     "id": "befc53ef59607703458e",
     "title": "Sachbearbeiter | Mitarbeiter (m/w/d) Servicecenter | Teilzeit",
     "company": "WISAG Job & Karriere GmbH & Co. KG",
@@ -803,21 +803,21 @@
     "first_seen_at": "2026-12-08T19:14:05.413112+00:00"
   },
   {
-    "id": "fabf1a26e4229ea24573",
-    "title": "Sicherheitsmitarbeiter (m/w/d) im Objektschutz – Chemnitz Teilzeit",
-    "company": "VSU Sächsische Wach- und Schliessgesellschaft mbH",
+    "id": "7ebb02e4da889a688644",
+    "title": "Servicekraft / Küchenhilfe Patientenverpflegung – Minijob (m/w/d)",
+    "company": "Concentus GmbH",
     "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004127819-S",
-    "description": "Sicherheitsmitarbeiter/in",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14922-22054153-S",
+    "description": "Helfer/in - Küche",
     "source": "bundesagentur",
     "category": "part-time",
     "role_family": "part-time",
-    "role_type": "part-time",
+    "role_type": "minijob",
     "seniority": "neutral",
     "employer_category": "Core",
     "language_requirement": "open",
     "remote": false,
-    "published_at": "2026-12-08",
+    "published_at": "2026-12-09",
     "score": 74,
     "reasons": [
       "Credible Part-time & Minijob entry point",
@@ -826,7 +826,33 @@
       "English-only role",
       "Recently posted"
     ],
-    "first_seen_at": "2026-12-08T19:14:05.412724+00:00"
+    "first_seen_at": "2026-12-09T21:56:34.516569+00:00"
+  },
+  {
+    "id": "846f1c84426f46e38206",
+    "title": "Verkaufsmitarbeiter (m/w/d), Aushilfe, Leipzig (Nova EKZ)",
+    "company": "Tchibo GmbH Abteilung HRO/HRO-P",
+    "location": "Leuna, Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11937-37315_60386-1-S",
+    "description": "Einzelhandelskaufmann/-frau",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-09",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-09T21:56:39.249226+00:00"
   },
   {
     "id": "1ba5ca6fc06984f4d661",
@@ -931,6 +957,31 @@
     "first_seen_at": "2026-11-24T22:00:18.548583+00:00"
   },
   {
+    "id": "ccf0563a9aa035c7e7bd",
+    "title": "Hauswirtschaftshilfe (m/w/d) Teilzeit",
+    "company": "ARWA Personaldienstleistungen GmbH Leipzig Nord",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14385-542-2661619-26-S",
+    "description": "Helfer/in - Hauswirtschaft",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-24",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-11-24T22:00:20.623672+00:00"
+  },
+  {
     "id": "ba06379a709c1b697a5c",
     "title": "Heilerziehungspfleger (m/w/d) Teilzeit",
     "company": "PERSO PLANKONTOR GmbH",
@@ -1004,6 +1055,31 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:18.548484+00:00"
+  },
+  {
+    "id": "94cb785cbd9eed5d5aa8",
+    "title": "Pflegefachkraft (m/w/d) Teilzeit",
+    "company": "PERSO PLANKONTOR GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-81HFBISQSB0TUT7Q-S",
+    "description": "Altenpfleger/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-24",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-11-24T22:00:20.623457+00:00"
   },
   {
     "id": "ef9edcdf892a7bda4296",
@@ -1306,31 +1382,6 @@
     "first_seen_at": "2026-11-24T22:00:18.548682+00:00"
   },
   {
-    "id": "bebdd6b09b17dff6a104",
-    "title": "Minijob / Aushilfe Garten (m/w/d)",
-    "company": "toom Baumarkt GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1438849-14771-1-S",
-    "description": "Einzelhandelskaufmann/-frau",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-08-12",
-    "score": 70,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-12-05T16:01:43.008532+00:00"
-  },
-  {
     "id": "a2e5c08b5bf30b1adcb0",
     "title": "Minijob als Exam. Pflegekraft (m/w/d)",
     "company": "tempora Personalservice GmbH",
@@ -1429,6 +1480,31 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:18.547735+00:00"
+  },
+  {
+    "id": "440e592b6c4a575c4840",
+    "title": "Minijob Reinigungskraft (m/w/d)",
+    "company": "Gebäudeservice Müller GmbH",
+    "location": "Halle (Saale), Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002903664-S",
+    "description": "Helfer/in - Reinigung",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-04-12",
+    "score": 70,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-09T21:56:34.517287+00:00"
   },
   {
     "id": "d33dd5b7d814a9b87d1d",
