@@ -102,32 +102,6 @@
     "first_seen_at": "2026-12-03T08:33:29.887542+00:00"
   },
   {
-    "id": "b75d2280811786b41210",
-    "title": "Werkstudent:in Software Engineering (m/w/d) - Python / KI / Web-Services | Healthcare Startup",
-    "company": "DOCMAiTE",
-    "location": "Oldenburg",
-    "url": "https://www.arbeitnow.com/jobs/companies/docmaite/werkstudentin-software-engineering-python-ki-web-services-healthcare-startup-oldenburg-222250",
-    "description": "DOCMAiTE gibt Arztpraxen Zeit zurück. Unsere lokale KI nimmt Praxisteams die tägliche Dokumenten- und Datenarbeit ab - damit mehr Zeit für Patient:innen bleibt und Behandlungsinformationen genau dann verfügbar sind, wenn sie gebraucht werden. Das Unternehmen wurde 2024 gegründet, entstand aus der Forschung der Universität Göttingen und wird von Kunden so geschätzt, dass einige selbst zu Investoren wurden. Als Werkstudent:in arbeitest du direkt an unserem Kernprodukt mit und bringst KI dorthin, wo sie im Praxisalltag wirklich hilft. Du bist fester Teil unseres kleinen, ambitionierten Entwicklungsteams und übernimmst echte Features, keine Nebenaufgaben. Dazu gehören die automatisierte Dokumentenverarbeitung und die Integration lokal laufender KI-Modelle. Du schreibst sauberen, wartbaren Code, denkst Lösungen mit und siehst, wie deine Arbeit direkt bei den Praxen ankommt. Neben dem Studium sammelst du so Erfahrung, die du in keiner Vorlesung bekommst. Aufgaben Du arbeitest in der Kernproduktentwicklung: Du setzt Features um, löst technische Probleme und arbeitest eng mit Produkt und Team zusammen. Neue Features und Verbesserungen in unserem Kernprodukt entwickeln, vor allem in Python/Django, von der Umsetzung über Tests bis zum Merge Lokale KI-Modelle in das Produkt integrieren und weiterentwickeln, z. B. für Dokumentenklassifikation, Extraktion und Textverarbeitung Web-Oberflächen mit JavaScript und Bootstrap umsetzen und benutzerfreundlich gestalten Im agilen Entwicklungsprozess mitarbeiten: Anforderungen gemeinsam verfeinern, Aufwände einschätzen, Code Reviews geben und bekommen Automatisierte Tests schreiben und so zu stabilen Releases beitragen (Git, Docker, PostgreSQL, Azure DevOps) Eigene technische Ideen einbringen, etwa zum Zusammenspiel von lokaler KI und Cloud-Komponenten Qualifikation Du bist an einer Hochschule eingeschrieben, z. B. in Informatik, Wirtschaftsinformatik, Data Science oder einem vergleichbaren Studiengang Du programmierst sicher in Python, etwa aus anspruchsvollen Studien-, Neben- oder eigenen Projekten; Erfahrung mit Django oder einem anderen Web-Framework ist ein Plus Du kennst die Grundlagen der Web-Entwicklung (HTML, CSS, JavaScript) und arbeitest auch gern mal am Frontend Du interessierst dich für KI und hast idealerweise schon damit gearbeitet, z. B. mit LLMs, lokal laufenden Modellen oder in NLP- bzw. ML-Projekten Git ist für dich selbstverständlich; erste Erfahrung mit Docker und relationalen Datenbanken (idealerweise PostgreSQL) ist von Vorteil Du arbeitest strukturiert, fragst nach, wenn etwas unklar ist, und kommunizierst offen im Team Du kannst im Semester etwa 15 bis 20 Stunden pro Woche arbeiten Benefits Vergütung: Faire Stundenvergütung (16-20€/Stunde), die mit deiner Erfahrung und deinem Beitrag wächst. Flexibilität: 15 bis 20 Stunden pro Woche im Semester, in den Semesterferien gern mehr. Deine Arbeitszeiten stimmen wir auf Vorlesungen und Prüfungsphasen ab. Echte Entwicklungsarbeit: Du arbeitest am Produkt, das Praxen täglich nutzen, mit Code Reviews und direktem Austausch mit erfahrenen Entwickler:innen. Technik: Technische Ausstattung, mit der du effizient arbeiten kannst, und Mitsprache bei der Toolchain. Perspektive: Möglichkeit für eine Abschlussarbeit mit Praxisbezug und die Option, nach dem Studium bei uns einzusteigen. Standort: Gut erreichbares Büro in Oldenburg in der Nähe der Universität. Wir arbeiten eng im Team und sind regelmäßig gemeinsam vor Ort. Wenn du neben dem Studium Teil eines ambitionierten Startup-Teams werden willst, bewirb dich gleich. Ein Lebenslauf reicht. Klick einfach auf „Jetzt bewerben“. Bei Rückfragen wende dich gern an Christoph. Wir freuen uns, von dir zu hören! Find more English Speaking Jobs in Germany on Arbeitnow",
-    "source": "arbeitnow",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "werkstudent",
-    "seniority": "junior",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-11T17:30:39+00:00",
-    "score": 84,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Location outside primary target markets",
-      "No strict German requirement detected",
-      "Builds transferable enterprise/technical experience"
-    ],
-    "first_seen_at": "2026-12-12T00:02:39.535303+00:00"
-  },
-  {
     "id": "060b9b31b6530e4cb06d",
     "title": "Junior Software Engineer mit Schwerpunkt Big Data (m/w/d) 26039-ICNB01",
     "company": "NG Engineering Consulting GmbH",
@@ -309,32 +283,6 @@
     "first_seen_at": "2026-12-09T21:56:36.135067+00:00"
   },
   {
-    "id": "d363e3a0355210d9cb46",
-    "title": "Ferrero Warenverräumung / Regalpflege / Merchandising (m/w/d) Minijob",
-    "company": "TMS Trademarketing Service GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16287-tmstr718563_7-S",
-    "description": "Helfer/in - Verkauf",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-10",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-10T23:41:12.830810+00:00"
-  },
-  {
     "id": "5d020191188920d07995",
     "title": "Gesundheits- und Krankenpflegehelfer (m/w/d) Teilzeit",
     "company": "PERSO PLANKONTOR GmbH",
@@ -411,32 +359,6 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-12-09T21:56:36.134864+00:00"
-  },
-  {
-    "id": "abe209ba6926e1fe639f",
-    "title": "Kundenberater Telekommunikation 2nd Level in Teilzeit (m/w/d)",
-    "company": "ellio",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-39f27106-4954-4a38--S",
-    "description": "Servicefachkraft - Dialogmarketing",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-09",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-09T21:56:36.135610+00:00"
   },
   {
     "id": "da544a6f93931f0f82b7",
@@ -751,6 +673,32 @@
     "first_seen_at": "2026-12-02T03:49:52.208941+00:00"
   },
   {
+    "id": "befc53ef59607703458e",
+    "title": "Sachbearbeiter | Mitarbeiter (m/w/d) Servicecenter | Teilzeit",
+    "company": "WISAG Job & Karriere GmbH & Co. KG",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6a7f5001-S",
+    "description": "Kaufmännische Fachkraft",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-04",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-12T22:51:39.120382+00:00"
+  },
+  {
     "id": "846f1c84426f46e38206",
     "title": "Verkaufsmitarbeiter (m/w/d), Aushilfe, Leipzig (Nova EKZ)",
     "company": "Tchibo GmbH Abteilung HRO/HRO-P",
@@ -1028,6 +976,31 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:20.624045+00:00"
+  },
+  {
+    "id": "57edb875ae7b1af4d8e4",
+    "title": "Minijob / Aushilfe Holzzuschnitt (m/w/d)",
+    "company": "toom Baumarkt GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1463635-14771-1-S",
+    "description": "Helfer/in - Holz, Flechtwaren",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-20",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-12T22:51:36.698376+00:00"
   },
   {
     "id": "5def9a09aac676c266d2",
