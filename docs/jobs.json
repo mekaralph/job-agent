@@ -102,6 +102,32 @@
     "first_seen_at": "2026-12-03T08:33:29.887542+00:00"
   },
   {
+    "id": "b75d2280811786b41210",
+    "title": "Werkstudent:in Software Engineering (m/w/d) - Python / KI / Web-Services | Healthcare Startup",
+    "company": "DOCMAiTE",
+    "location": "Oldenburg",
+    "url": "https://www.arbeitnow.com/jobs/companies/docmaite/werkstudentin-software-engineering-python-ki-web-services-healthcare-startup-oldenburg-222250",
+    "description": "DOCMAiTE gibt Arztpraxen Zeit zurück. Unsere lokale KI nimmt Praxisteams die tägliche Dokumenten- und Datenarbeit ab - damit mehr Zeit für Patient:innen bleibt und Behandlungsinformationen genau dann verfügbar sind, wenn sie gebraucht werden. Das Unternehmen wurde 2024 gegründet, entstand aus der Forschung der Universität Göttingen und wird von Kunden so geschätzt, dass einige selbst zu Investoren wurden. Als Werkstudent:in arbeitest du direkt an unserem Kernprodukt mit und bringst KI dorthin, wo sie im Praxisalltag wirklich hilft. Du bist fester Teil unseres kleinen, ambitionierten Entwicklungsteams und übernimmst echte Features, keine Nebenaufgaben. Dazu gehören die automatisierte Dokumentenverarbeitung und die Integration lokal laufender KI-Modelle. Du schreibst sauberen, wartbaren Code, denkst Lösungen mit und siehst, wie deine Arbeit direkt bei den Praxen ankommt. Neben dem Studium sammelst du so Erfahrung, die du in keiner Vorlesung bekommst. Aufgaben Du arbeitest in der Kernproduktentwicklung: Du setzt Features um, löst technische Probleme und arbeitest eng mit Produkt und Team zusammen. Neue Features und Verbesserungen in unserem Kernprodukt entwickeln, vor allem in Python/Django, von der Umsetzung über Tests bis zum Merge Lokale KI-Modelle in das Produkt integrieren und weiterentwickeln, z. B. für Dokumentenklassifikation, Extraktion und Textverarbeitung Web-Oberflächen mit JavaScript und Bootstrap umsetzen und benutzerfreundlich gestalten Im agilen Entwicklungsprozess mitarbeiten: Anforderungen gemeinsam verfeinern, Aufwände einschätzen, Code Reviews geben und bekommen Automatisierte Tests schreiben und so zu stabilen Releases beitragen (Git, Docker, PostgreSQL, Azure DevOps) Eigene technische Ideen einbringen, etwa zum Zusammenspiel von lokaler KI und Cloud-Komponenten Qualifikation Du bist an einer Hochschule eingeschrieben, z. B. in Informatik, Wirtschaftsinformatik, Data Science oder einem vergleichbaren Studiengang Du programmierst sicher in Python, etwa aus anspruchsvollen Studien-, Neben- oder eigenen Projekten; Erfahrung mit Django oder einem anderen Web-Framework ist ein Plus Du kennst die Grundlagen der Web-Entwicklung (HTML, CSS, JavaScript) und arbeitest auch gern mal am Frontend Du interessierst dich für KI und hast idealerweise schon damit gearbeitet, z. B. mit LLMs, lokal laufenden Modellen oder in NLP- bzw. ML-Projekten Git ist für dich selbstverständlich; erste Erfahrung mit Docker und relationalen Datenbanken (idealerweise PostgreSQL) ist von Vorteil Du arbeitest strukturiert, fragst nach, wenn etwas unklar ist, und kommunizierst offen im Team Du kannst im Semester etwa 15 bis 20 Stunden pro Woche arbeiten Benefits Vergütung: Faire Stundenvergütung (16-20€/Stunde), die mit deiner Erfahrung und deinem Beitrag wächst. Flexibilität: 15 bis 20 Stunden pro Woche im Semester, in den Semesterferien gern mehr. Deine Arbeitszeiten stimmen wir auf Vorlesungen und Prüfungsphasen ab. Echte Entwicklungsarbeit: Du arbeitest am Produkt, das Praxen täglich nutzen, mit Code Reviews und direktem Austausch mit erfahrenen Entwickler:innen. Technik: Technische Ausstattung, mit der du effizient arbeiten kannst, und Mitsprache bei der Toolchain. Perspektive: Möglichkeit für eine Abschlussarbeit mit Praxisbezug und die Option, nach dem Studium bei uns einzusteigen. Standort: Gut erreichbares Büro in Oldenburg in der Nähe der Universität. Wir arbeiten eng im Team und sind regelmäßig gemeinsam vor Ort. Wenn du neben dem Studium Teil eines ambitionierten Startup-Teams werden willst, bewirb dich gleich. Ein Lebenslauf reicht. Klick einfach auf „Jetzt bewerben“. Bei Rückfragen wende dich gern an Christoph. Wir freuen uns, von dir zu hören! Find more English Speaking Jobs in Germany on Arbeitnow",
+    "source": "arbeitnow",
+    "category": "field",
+    "role_family": "field",
+    "role_type": "werkstudent",
+    "seniority": "junior",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-11T17:30:39+00:00",
+    "score": 84,
+    "reasons": [
+      "Credible Software Engineer entry point",
+      "Clear entry-level/student framing",
+      "Location outside primary target markets",
+      "No strict German requirement detected",
+      "Builds transferable enterprise/technical experience"
+    ],
+    "first_seen_at": "2026-12-12T00:02:39.535303+00:00"
+  },
+  {
     "id": "060b9b31b6530e4cb06d",
     "title": "Junior Software Engineer mit Schwerpunkt Big Data (m/w/d) 26039-ICNB01",
     "company": "NG Engineering Consulting GmbH",
@@ -117,7 +143,7 @@
     "language_requirement": "open",
     "remote": false,
     "published_at": "2026-11-10",
-    "score": 85,
+    "score": 83,
     "reasons": [
       "Credible Software Engineer entry point",
       "Clear entry-level/student framing",
@@ -125,32 +151,6 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:16.572779+00:00"
-  },
-  {
-    "id": "1bfa675285f2fc4494f4",
-    "title": "Altenpfleger (m/w/d) Teilzeit",
-    "company": "PERSO PLANKONTOR GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-56NFPX0NBY5BT0W2-S",
-    "description": "Pflegefachmann/-frau (Altenpflege)",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-26",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-11-26T17:27:25.190269+00:00"
   },
   {
     "id": "b71f7061fe2bdc4b652c",
@@ -229,32 +229,6 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-12-04T15:34:04.359136+00:00"
-  },
-  {
-    "id": "5af477b32279fca99fa1",
-    "title": "Aushilfe Lager",
-    "company": "Theodora Kontodimou",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004073360-S",
-    "description": "Helfer/in - Papier, Verpackung",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-26",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-11-26T17:27:28.070596+00:00"
   },
   {
     "id": "ed11b1be71a0bf79c068",
@@ -385,32 +359,6 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-12-09T21:56:36.135017+00:00"
-  },
-  {
-    "id": "3fb81541f9f20c087425",
-    "title": "IT-Support Außendienst (m/w/d) – Minijob | 15–18 €/Std. | Leipzig",
-    "company": "Kevin Fongrad & Julian Krumpholz TechPaten GbR",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004143083-S",
-    "description": "IT-Kundenbetreuer/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-10",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-10T23:41:12.830895+00:00"
   },
   {
     "id": "c9306980cb244d722b09",
@@ -699,6 +647,32 @@
     "first_seen_at": "2026-12-03T08:33:31.682228+00:00"
   },
   {
+    "id": "82b321d27ea13b81b82a",
+    "title": "Minijob Servicekraft (m/w/d) / Spielhallenaufsicht (m/w/d)",
+    "company": "Löwen Play GmbH",
+    "location": "Bad Dürrenberg, Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004147562-S",
+    "description": "Spielhallenaufsicht",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-11",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-12T00:02:47.442405+00:00"
+  },
+  {
     "id": "86b3cbbacd091f6fcca1",
     "title": "Minijob: Objektbetreuung und kleine Transporte in Leipzig (m/w/d)",
     "company": "Karg Consulting GmbH",
@@ -777,58 +751,6 @@
     "first_seen_at": "2026-12-02T03:49:52.208941+00:00"
   },
   {
-    "id": "7ebb02e4da889a688644",
-    "title": "Servicekraft / Küchenhilfe Patientenverpflegung – Minijob (m/w/d)",
-    "company": "Concentus GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14922-22054153-S",
-    "description": "Helfer/in - Küche",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-09",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-09T21:56:34.516569+00:00"
-  },
-  {
-    "id": "d1403ce5022af0b91f3a",
-    "title": "Verkaufsberater / Kundenberater Autovermietung Van & Truck (m/w/d) Teilzeit",
-    "company": "SIXT SE",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-KEBUDM-FZE-S",
-    "description": "Verkaufsberater/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-10",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-10T23:41:14.177727+00:00"
-  },
-  {
     "id": "846f1c84426f46e38206",
     "title": "Verkaufsmitarbeiter (m/w/d), Aushilfe, Leipzig (Nova EKZ)",
     "company": "Tchibo GmbH Abteilung HRO/HRO-P",
@@ -881,11 +803,11 @@
     "first_seen_at": "2026-12-10T23:41:14.176873+00:00"
   },
   {
-    "id": "7b7424605fe96987afdd",
-    "title": "Verkäufer (m/w/d) Teilzeit",
-    "company": "Dirk Rossmann GmbH",
+    "id": "1ba5ca6fc06984f4d661",
+    "title": "Verkäufer in Teilzeit (m/w/d)",
+    "company": "mister*lady GmbH",
     "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12942-1662534-1-S",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004101403-S",
     "description": "Verkäufer/in",
     "source": "bundesagentur",
     "category": "part-time",
@@ -895,7 +817,7 @@
     "employer_category": "Core",
     "language_requirement": "open",
     "remote": false,
-    "published_at": "2026-12-10",
+    "published_at": "2026-12-02",
     "score": 74,
     "reasons": [
       "Credible Part-time & Minijob entry point",
@@ -904,33 +826,7 @@
       "English-only role",
       "Recently posted"
     ],
-    "first_seen_at": "2026-12-10T23:41:14.176135+00:00"
-  },
-  {
-    "id": "c19f9cbba9a576c91545",
-    "title": "Verwaltungskraft (m/w/d) auf Minijob-Basis",
-    "company": "CompetenzWerkstatt Beruf",
-    "location": "Halle (Saale), Sachsen Anhalt, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-0490627c_JB5319534-S",
-    "description": "Helfer/in - Büro, Verwaltung",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-10",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-10T23:41:12.831055+00:00"
+    "first_seen_at": "2026-12-12T00:02:49.388920+00:00"
   },
   {
     "id": "81bd84b6a51c7dfc779e",
@@ -982,6 +878,56 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:20.623580+00:00"
+  },
+  {
+    "id": "1bfa675285f2fc4494f4",
+    "title": "Altenpfleger (m/w/d) Teilzeit",
+    "company": "PERSO PLANKONTOR GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-56NFPX0NBY5BT0W2-S",
+    "description": "Pflegefachmann/-frau (Altenpflege)",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-26",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-11-26T17:27:25.190269+00:00"
+  },
+  {
+    "id": "5af477b32279fca99fa1",
+    "title": "Aushilfe Lager",
+    "company": "Theodora Kontodimou",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004073360-S",
+    "description": "Helfer/in - Papier, Verpackung",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-26",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-11-26T17:27:28.070596+00:00"
   },
   {
     "id": "185041cb7444a9f6d99f",
@@ -1482,6 +1428,56 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:18.548025+00:00"
+  },
+  {
+    "id": "09f8848a10b3f08403c3",
+    "title": "Minijob Aushilfsverkäufer (m/w/d)",
+    "company": "mister*lady GmbH",
+    "location": "Leuna, Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003401739-S",
+    "description": "Verkäufer/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-07-17",
+    "score": 70,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-12T00:02:47.443221+00:00"
+  },
+  {
+    "id": "63e84c10449fb47aa186",
+    "title": "Minijob Lagermitarbeiter (m/w/d)",
+    "company": "Logiful GmbH",
+    "location": "Bad Dürrenberg, Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003867358-S",
+    "description": "Lager- und Transportarbeiter/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-10-16",
+    "score": 70,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-12T00:02:47.443159+00:00"
   },
   {
     "id": "3fb11b333e38ed8d498c",
