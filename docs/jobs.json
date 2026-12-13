@@ -878,31 +878,6 @@
     "first_seen_at": "2026-11-26T17:27:28.070596+00:00"
   },
   {
-    "id": "185041cb7444a9f6d99f",
-    "title": "Aushilfe/Minijob im Verkauf (m/w/d)",
-    "company": "Media-Saturn Deutschland GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18019-202233-S",
-    "description": "Kaufmann/-frau - Einzelhandel (Elektrogeräte)",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-18",
-    "score": 72,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:18.548583+00:00"
-  },
-  {
     "id": "ccf0563a9aa035c7e7bd",
     "title": "Hauswirtschaftshilfe (m/w/d) Teilzeit",
     "company": "ARWA Personaldienstleistungen GmbH Leipzig Nord",
@@ -951,31 +926,6 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:20.623761+00:00"
-  },
-  {
-    "id": "f796c35d596fa7007bde",
-    "title": "Krankenschwester (m/w/d) Teilzeit",
-    "company": "PERSO PLANKONTOR GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-X55FDG89ODXI5OFK-S",
-    "description": "Krankenschwester/-pfleger",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-13",
-    "score": 72,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:20.624045+00:00"
   },
   {
     "id": "57edb875ae7b1af4d8e4",
@@ -1551,6 +1501,31 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:18.547917+00:00"
+  },
+  {
+    "id": "6e46ec7933a33bd8ff2d",
+    "title": "Teamassistenz in Voll- oder Teilzeit (m/w/d)",
+    "company": "Baker Tilly Holding GmbH Wirtschaftsprüfungs- gesellschaft",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003880947-S",
+    "description": "Büroassistent/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-10-20",
+    "score": 70,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-13T22:28:11.556655+00:00"
   },
   {
     "id": "d49a4e6d5c52685786bc",
