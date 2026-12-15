@@ -1,55 +1,5 @@
 [
   {
-    "id": "ae754fbc1c3ddd54b59d",
-    "title": "Junior Software Engineer (m/w/d) Fullstack Mietwagen International",
-    "company": "CHECK24 Services Personal GmbH",
-    "location": "München, Bayern, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-8a22ea36e2f44c05acf-S",
-    "description": "Fullstack-Entwickler/in",
-    "source": "bundesagentur",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "entry-level",
-    "seniority": "junior",
-    "employer_category": "Accessible",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-13",
-    "score": 88,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:16.572672+00:00"
-  },
-  {
-    "id": "e85bdc5ace25ae648d52",
-    "title": "Junior Software Engineer (m/w/d) Fullstack, CHECK24 Versicherungen Gesundheit",
-    "company": "CHECK24 - InsurTech",
-    "location": "Hamburg, Hamburg, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2377405-S",
-    "description": "Softwareentwickler/in",
-    "source": "bundesagentur",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "entry-level",
-    "seniority": "junior",
-    "employer_category": "Accessible",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-13",
-    "score": 88,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-26T17:27:22.303903+00:00"
-  },
-  {
     "id": "e01a5b9e686a98cd602e",
     "title": "Algorithmic Software Engineer - Junior/Mid-Level (All Genders)",
     "company": "Zalando SE",
@@ -100,6 +50,56 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-12-03T08:33:29.887542+00:00"
+  },
+  {
+    "id": "ae754fbc1c3ddd54b59d",
+    "title": "Junior Software Engineer (m/w/d) Fullstack Mietwagen International",
+    "company": "CHECK24 Services Personal GmbH",
+    "location": "München, Bayern, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-8a22ea36e2f44c05acf-S",
+    "description": "Fullstack-Entwickler/in",
+    "source": "bundesagentur",
+    "category": "field",
+    "role_family": "field",
+    "role_type": "entry-level",
+    "seniority": "junior",
+    "employer_category": "Accessible",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-13",
+    "score": 86,
+    "reasons": [
+      "Credible Software Engineer entry point",
+      "Clear entry-level/student framing",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-11-24T22:00:16.572672+00:00"
+  },
+  {
+    "id": "e85bdc5ace25ae648d52",
+    "title": "Junior Software Engineer (m/w/d) Fullstack, CHECK24 Versicherungen Gesundheit",
+    "company": "CHECK24 - InsurTech",
+    "location": "Hamburg, Hamburg, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2377405-S",
+    "description": "Softwareentwickler/in",
+    "source": "bundesagentur",
+    "category": "field",
+    "role_family": "field",
+    "role_type": "entry-level",
+    "seniority": "junior",
+    "employer_category": "Accessible",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-13",
+    "score": 86,
+    "reasons": [
+      "Credible Software Engineer entry point",
+      "Clear entry-level/student framing",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-11-26T17:27:22.303903+00:00"
   },
   {
     "id": "060b9b31b6530e4cb06d",
@@ -231,21 +231,21 @@
     "first_seen_at": "2026-12-05T16:01:47.623345+00:00"
   },
   {
-    "id": "859c0a1f796465af2cbf",
-    "title": "Bauzeichner Infrastrukturplanung (m/w/d) Vollzeit / Teilzeit",
-    "company": "VCDB VerkehrsConsult Dresden-Berlin GmbH",
+    "id": "26e57800153b0127ed30",
+    "title": "Aushilfskraft Lager – Minijob (m/w/d)",
+    "company": "PHOENIX Pharmahandel GmbH & Co. KG",
     "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-54763-YF-S",
-    "description": "Bauzeichner/in",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004151233-S",
+    "description": "Fachkraft - Lagerlogistik",
     "source": "bundesagentur",
     "category": "part-time",
     "role_family": "part-time",
-    "role_type": "part-time",
+    "role_type": "minijob",
     "seniority": "neutral",
     "employer_category": "Core",
     "language_requirement": "open",
     "remote": false,
-    "published_at": "2026-12-07",
+    "published_at": "2026-12-14",
     "score": 74,
     "reasons": [
       "Credible Part-time & Minijob entry point",
@@ -254,33 +254,7 @@
       "English-only role",
       "Recently posted"
     ],
-    "first_seen_at": "2026-12-07T20:24:32.995282+00:00"
-  },
-  {
-    "id": "1d38b1dfd740c797406d",
-    "title": "Dialyseassistenz (m/w/d) in Vollzeit / Teilzeit",
-    "company": "Nierenzentrum Leipzig",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12688-REG-45188-RJA-S",
-    "description": "Pflegefachmann/-frau (Ausbildung)",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-09",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-09T21:56:36.135067+00:00"
+    "first_seen_at": "2026-12-15T03:00:57.139609+00:00"
   },
   {
     "id": "5d020191188920d07995",
@@ -307,6 +281,58 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-12-09T21:56:36.135017+00:00"
+  },
+  {
+    "id": "e85758e59a990c702b35",
+    "title": "Gesundheits- und Krankenpfleger (m/w/d) Teilzeit",
+    "company": "PERSO PLANKONTOR GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-VJ1ZWLH8CN0QQGCC-S",
+    "description": "Gesundheits- und Krankenpfleger/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-14",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-15T03:00:59.523513+00:00"
+  },
+  {
+    "id": "3748b4151bdb41ab97d4",
+    "title": "Glasreiniger Teilzeit 04177 Leipzig (m/w/d)",
+    "company": "Wackler Group",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-f0379cf4-98da-4546--S",
+    "description": "Glasreiniger/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-14",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-15T03:00:59.524628+00:00"
   },
   {
     "id": "c9306980cb244d722b09",
@@ -361,12 +387,12 @@
     "first_seen_at": "2026-12-09T21:56:36.134864+00:00"
   },
   {
-    "id": "da544a6f93931f0f82b7",
-    "title": "Lagermitarbeiter (w/m/d) - Studentenjob/ Teilzeit (8 Std./Woche)",
-    "company": "Ikea Deutschland GmbH & Co KG",
-    "location": "Leuna, Sachsen Anhalt, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16971-499547832-S",
-    "description": "Fachkraft - Lagerlogistik",
+    "id": "4c1a6318788efb07bc96",
+    "title": "Krankenschwester (m/w/d) - Teilzeit",
+    "company": "PERSO PLANKONTOR GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-JBJBJQUI2G4R76J5-S",
+    "description": "Gesundheits- und Krankenpfleger/in",
     "source": "bundesagentur",
     "category": "part-time",
     "role_family": "part-time",
@@ -375,7 +401,7 @@
     "employer_category": "Core",
     "language_requirement": "open",
     "remote": false,
-    "published_at": "2026-11-30",
+    "published_at": "2026-12-14",
     "score": 74,
     "reasons": [
       "Credible Part-time & Minijob entry point",
@@ -384,7 +410,7 @@
       "English-only role",
       "Recently posted"
     ],
-    "first_seen_at": "2026-11-30T19:51:38.771709+00:00"
+    "first_seen_at": "2026-12-15T03:00:59.523305+00:00"
   },
   {
     "id": "bebdd6b09b17dff6a104",
@@ -673,12 +699,12 @@
     "first_seen_at": "2026-12-02T03:49:52.208941+00:00"
   },
   {
-    "id": "befc53ef59607703458e",
-    "title": "Sachbearbeiter | Mitarbeiter (m/w/d) Servicecenter | Teilzeit",
-    "company": "WISAG Job & Karriere GmbH & Co. KG",
+    "id": "94cb785cbd9eed5d5aa8",
+    "title": "Pflegefachkraft (m/w/d) Teilzeit",
+    "company": "PERSO PLANKONTOR GmbH",
     "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6a7f5001-S",
-    "description": "Kaufmännische Fachkraft",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-BKK1XB1DWQHU8UEX-S",
+    "description": "Altenpfleger/in",
     "source": "bundesagentur",
     "category": "part-time",
     "role_family": "part-time",
@@ -687,7 +713,7 @@
     "employer_category": "Core",
     "language_requirement": "open",
     "remote": false,
-    "published_at": "2026-12-04",
+    "published_at": "2026-12-14",
     "score": 74,
     "reasons": [
       "Credible Part-time & Minijob entry point",
@@ -696,7 +722,59 @@
       "English-only role",
       "Recently posted"
     ],
-    "first_seen_at": "2026-12-12T22:51:39.120382+00:00"
+    "first_seen_at": "2026-11-24T22:00:20.623457+00:00"
+  },
+  {
+    "id": "d6ca4ddaec3f3c98224f",
+    "title": "Pflegehelfer (m/w/d)  Teilzeit",
+    "company": "PERSO PLANKONTOR GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-UXU8A85UHTMEDTB2-S",
+    "description": "Gesundheits- und Krankenpflegehelfer/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-14",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-11-24T22:00:20.624374+00:00"
+  },
+  {
+    "id": "5d97d58ab6cfb66afad6",
+    "title": "Teilzeit Glasreiniger Zoo Leipzig (m/w/d)",
+    "company": "Wackler Group",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-300cc7df-5602-4711--S",
+    "description": "Glasreiniger/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-14",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-15T03:00:59.523677+00:00"
   },
   {
     "id": "846f1c84426f46e38206",
@@ -751,11 +829,11 @@
     "first_seen_at": "2026-12-10T23:41:14.176873+00:00"
   },
   {
-    "id": "1ba5ca6fc06984f4d661",
-    "title": "Verkäufer in Teilzeit (m/w/d)",
-    "company": "mister*lady GmbH",
+    "id": "7b7424605fe96987afdd",
+    "title": "Verkäufer (m/w/d) Teilzeit",
+    "company": "Dirk Rossmann GmbH",
     "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004101403-S",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12942-1662534-1-S",
     "description": "Verkäufer/in",
     "source": "bundesagentur",
     "category": "part-time",
@@ -765,7 +843,7 @@
     "employer_category": "Core",
     "language_requirement": "open",
     "remote": false,
-    "published_at": "2026-12-02",
+    "published_at": "2026-12-10",
     "score": 74,
     "reasons": [
       "Credible Part-time & Minijob entry point",
@@ -774,7 +852,7 @@
       "English-only role",
       "Recently posted"
     ],
-    "first_seen_at": "2026-12-12T00:02:49.388920+00:00"
+    "first_seen_at": "2026-12-15T03:00:59.523379+00:00"
   },
   {
     "id": "81bd84b6a51c7dfc779e",
@@ -853,31 +931,6 @@
     "first_seen_at": "2026-11-26T17:27:25.190269+00:00"
   },
   {
-    "id": "5af477b32279fca99fa1",
-    "title": "Aushilfe Lager",
-    "company": "Theodora Kontodimou",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004073360-S",
-    "description": "Helfer/in - Papier, Verpackung",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-26",
-    "score": 72,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-26T17:27:28.070596+00:00"
-  },
-  {
     "id": "ccf0563a9aa035c7e7bd",
     "title": "Hauswirtschaftshilfe (m/w/d) Teilzeit",
     "company": "ARWA Personaldienstleistungen GmbH Leipzig Nord",
@@ -928,6 +981,31 @@
     "first_seen_at": "2026-11-24T22:00:20.623761+00:00"
   },
   {
+    "id": "da544a6f93931f0f82b7",
+    "title": "Lagermitarbeiter (w/m/d) - Studentenjob/ Teilzeit (8 Std./Woche)",
+    "company": "Ikea Deutschland GmbH & Co KG",
+    "location": "Leuna, Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16971-499547832-S",
+    "description": "Fachkraft - Lagerlogistik",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-30",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-11-30T19:51:38.771709+00:00"
+  },
+  {
     "id": "57edb875ae7b1af4d8e4",
     "title": "Minijob / Aushilfe Holzzuschnitt (m/w/d)",
     "company": "toom Baumarkt GmbH",
@@ -976,56 +1054,6 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-25T17:43:28.334614+00:00"
-  },
-  {
-    "id": "94cb785cbd9eed5d5aa8",
-    "title": "Pflegefachkraft (m/w/d) Teilzeit",
-    "company": "PERSO PLANKONTOR GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-81HFBISQSB0TUT7Q-S",
-    "description": "Altenpfleger/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-24",
-    "score": 72,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:20.623457+00:00"
-  },
-  {
-    "id": "d6ca4ddaec3f3c98224f",
-    "title": "Pflegehelfer (m/w/d) Teilzeit",
-    "company": "PERSO PLANKONTOR GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14087-0XJN1K13Y9JS7IX5-S",
-    "description": "Altenpflegehelfer/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-25",
-    "score": 72,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-11-24T22:00:20.624374+00:00"
   },
   {
     "id": "ef9edcdf892a7bda4296",
@@ -1501,31 +1529,6 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-24T22:00:18.547917+00:00"
-  },
-  {
-    "id": "6e46ec7933a33bd8ff2d",
-    "title": "Teamassistenz in Voll- oder Teilzeit (m/w/d)",
-    "company": "Baker Tilly Holding GmbH Wirtschaftsprüfungs- gesellschaft",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003880947-S",
-    "description": "Büroassistent/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-10-20",
-    "score": 70,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-12-13T22:28:11.556655+00:00"
   },
   {
     "id": "d49a4e6d5c52685786bc",
