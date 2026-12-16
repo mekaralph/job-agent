@@ -1,31 +1,5 @@
 [
   {
-    "id": "e01a5b9e686a98cd602e",
-    "title": "Algorithmic Software Engineer - Junior/Mid-Level (All Genders)",
-    "company": "Zalando SE",
-    "location": "Berlin, Berlin, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18251-35214-S",
-    "description": "Softwareentwickler/in",
-    "source": "bundesagentur",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "entry-level",
-    "seniority": "junior",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-01",
-    "score": 87,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-02T03:49:48.735493+00:00"
-  },
-  {
     "id": "20db9f894676aa7ef8fe",
     "title": "Junior Software Engineer mit Schwerpunkt Linux (w/m/d) - Defence",
     "company": "Brunel GmbH",
@@ -50,6 +24,32 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-12-03T08:33:29.887542+00:00"
+  },
+  {
+    "id": "d49ac239475688654de4",
+    "title": "Junior Software Engineer Schwerpunkt Projektmanageme (m/w/d)",
+    "company": "Steadforce",
+    "location": "München, Bayern, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-177f12ec_JB5316354-S",
+    "description": "Softwareentwickler/in",
+    "source": "bundesagentur",
+    "category": "field",
+    "role_family": "field",
+    "role_type": "entry-level",
+    "seniority": "junior",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-15",
+    "score": 87,
+    "reasons": [
+      "Credible Software Engineer entry point",
+      "Clear entry-level/student framing",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-16T02:44:15.528495+00:00"
   },
   {
     "id": "ae754fbc1c3ddd54b59d",
@@ -100,6 +100,31 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-26T17:27:22.303903+00:00"
+  },
+  {
+    "id": "e01a5b9e686a98cd602e",
+    "title": "Algorithmic Software Engineer - Junior/Mid-Level (All Genders)",
+    "company": "Zalando SE",
+    "location": "Berlin, Berlin, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18251-35214-S",
+    "description": "Softwareentwickler/in",
+    "source": "bundesagentur",
+    "category": "field",
+    "role_family": "field",
+    "role_type": "entry-level",
+    "seniority": "junior",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-01",
+    "score": 85,
+    "reasons": [
+      "Credible Software Engineer entry point",
+      "Clear entry-level/student framing",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-02T03:49:48.735493+00:00"
   },
   {
     "id": "060b9b31b6530e4cb06d",
@@ -309,58 +334,6 @@
     "first_seen_at": "2026-12-15T03:00:59.523513+00:00"
   },
   {
-    "id": "3748b4151bdb41ab97d4",
-    "title": "Glasreiniger Teilzeit 04177 Leipzig (m/w/d)",
-    "company": "Wackler Group",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-f0379cf4-98da-4546--S",
-    "description": "Glasreiniger/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-14",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-15T03:00:59.524628+00:00"
-  },
-  {
-    "id": "c9306980cb244d722b09",
-    "title": "Kassierer/in (m/w/d) Voll- und Teilzeit",
-    "company": "MEIN FISCHER GmbH & Co.KG",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004096052-S",
-    "description": "Kassierer/in (Handel)",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-01",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-02T03:49:52.209067+00:00"
-  },
-  {
     "id": "ee87c9a5b722b696bd74",
     "title": "Krankenpfleger (m/w/d) - Teilzeit",
     "company": "PERSO PLANKONTOR GmbH",
@@ -439,58 +412,6 @@
     "first_seen_at": "2026-12-10T23:41:12.829604+00:00"
   },
   {
-    "id": "26b313c4bb0a39600e9b",
-    "title": "Minijob Altenpflegehelfer (m/w/d)",
-    "company": "TRUECARE GmbH NL Leipzig",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-437A4091-S",
-    "description": "Altenpflegehelfer/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-01",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-11-24T22:00:18.547392+00:00"
-  },
-  {
-    "id": "323169e1976f05957071",
-    "title": "Minijob Altenpfleger (m/w/d)",
-    "company": "TRUECARE GmbH NL Leipzig",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-437A4089-S",
-    "description": "Altenpfleger/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-01",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-11-24T22:00:18.547546+00:00"
-  },
-  {
     "id": "029269306a3803296873",
     "title": "Minijob Hausmeister (m/w/d)",
     "company": "Hanke Christoph",
@@ -543,12 +464,12 @@
     "first_seen_at": "2026-12-10T23:41:12.829759+00:00"
   },
   {
-    "id": "9873706a1e5d5c7fa8bd",
-    "title": "Minijob Pflegefachkraft (m/w/d)",
-    "company": "TRUECARE GmbH NL Leipzig",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-437A4090-S",
-    "description": "Pflegefachmann/-frau (Altenpflege)",
+    "id": "b4fc6acc0c21c90f7674",
+    "title": "Minijob Praxisreinigung",
+    "company": "Zahnarztpraxis Birkenmeier",
+    "location": "Bad Dürrenberg, Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004163578-S",
+    "description": "Gebäudereiniger/in",
     "source": "bundesagentur",
     "category": "part-time",
     "role_family": "part-time",
@@ -557,7 +478,7 @@
     "employer_category": "Core",
     "language_requirement": "open",
     "remote": false,
-    "published_at": "2026-12-01",
+    "published_at": "2026-12-15",
     "score": 74,
     "reasons": [
       "Credible Part-time & Minijob entry point",
@@ -566,33 +487,7 @@
       "English-only role",
       "Recently posted"
     ],
-    "first_seen_at": "2026-11-24T22:00:18.547634+00:00"
-  },
-  {
-    "id": "7b462cea6a81c22be973",
-    "title": "Minijob Reinigungskraft (m/w/d)",
-    "company": "Fitness 59 Activ Halle GmbH",
-    "location": "Halle (Saale), Sachsen Anhalt, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004091926-S",
-    "description": "Helfer/in - Reinigung",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-01",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-03T08:33:31.682228+00:00"
+    "first_seen_at": "2026-12-16T02:44:17.703977+00:00"
   },
   {
     "id": "82b321d27ea13b81b82a",
@@ -775,6 +670,32 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-12-15T03:00:59.523677+00:00"
+  },
+  {
+    "id": "d1403ce5022af0b91f3a",
+    "title": "Verkaufsberater / Kundenberater Autovermietung Van & Truck (m/w/d) Teilzeit",
+    "company": "SIXT SE",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-KEBUDM-FZE-S",
+    "description": "Verkaufsberater/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-15",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-16T02:44:19.634872+00:00"
   },
   {
     "id": "846f1c84426f46e38206",
@@ -981,6 +902,31 @@
     "first_seen_at": "2026-11-24T22:00:20.623761+00:00"
   },
   {
+    "id": "c9306980cb244d722b09",
+    "title": "Kassierer/in (m/w/d) Voll- und Teilzeit",
+    "company": "MEIN FISCHER GmbH & Co.KG",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004096052-S",
+    "description": "Kassierer/in (Handel)",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-01",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-02T03:49:52.209067+00:00"
+  },
+  {
     "id": "da544a6f93931f0f82b7",
     "title": "Lagermitarbeiter (w/m/d) - Studentenjob/ Teilzeit (8 Std./Woche)",
     "company": "Ikea Deutschland GmbH & Co KG",
@@ -1006,12 +952,12 @@
     "first_seen_at": "2026-11-30T19:51:38.771709+00:00"
   },
   {
-    "id": "57edb875ae7b1af4d8e4",
-    "title": "Minijob / Aushilfe Holzzuschnitt (m/w/d)",
-    "company": "toom Baumarkt GmbH",
+    "id": "26b313c4bb0a39600e9b",
+    "title": "Minijob Altenpflegehelfer (m/w/d)",
+    "company": "TRUECARE GmbH NL Leipzig",
     "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1463635-14771-1-S",
-    "description": "Helfer/in - Holz, Flechtwaren",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-437A4091-S",
+    "description": "Altenpflegehelfer/in",
     "source": "bundesagentur",
     "category": "part-time",
     "role_family": "part-time",
@@ -1020,7 +966,7 @@
     "employer_category": "Core",
     "language_requirement": "open",
     "remote": false,
-    "published_at": "2026-11-20",
+    "published_at": "2026-12-01",
     "score": 72,
     "reasons": [
       "Credible Part-time & Minijob entry point",
@@ -1028,7 +974,32 @@
       "Located in Germany",
       "English-only role"
     ],
-    "first_seen_at": "2026-12-12T22:51:36.698376+00:00"
+    "first_seen_at": "2026-11-24T22:00:18.547392+00:00"
+  },
+  {
+    "id": "323169e1976f05957071",
+    "title": "Minijob Altenpfleger (m/w/d)",
+    "company": "TRUECARE GmbH NL Leipzig",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-437A4089-S",
+    "description": "Altenpfleger/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-01",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-11-24T22:00:18.547546+00:00"
   },
   {
     "id": "5def9a09aac676c266d2",
@@ -1054,6 +1025,56 @@
       "English-only role"
     ],
     "first_seen_at": "2026-11-25T17:43:28.334614+00:00"
+  },
+  {
+    "id": "9873706a1e5d5c7fa8bd",
+    "title": "Minijob Pflegefachkraft (m/w/d)",
+    "company": "TRUECARE GmbH NL Leipzig",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-437A4090-S",
+    "description": "Pflegefachmann/-frau (Altenpflege)",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-01",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-11-24T22:00:18.547634+00:00"
+  },
+  {
+    "id": "7b462cea6a81c22be973",
+    "title": "Minijob Reinigungskraft (m/w/d)",
+    "company": "Fitness 59 Activ Halle GmbH",
+    "location": "Halle (Saale), Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004091926-S",
+    "description": "Helfer/in - Reinigung",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-01",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-03T08:33:31.682228+00:00"
   },
   {
     "id": "ef9edcdf892a7bda4296",
