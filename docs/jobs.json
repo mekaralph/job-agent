@@ -1,83 +1,5 @@
 [
   {
-    "id": "21699ef5412823039eaf",
-    "title": "Software Engineering Intern – Connected Vehicle Platform (April - September 2027)",
-    "company": "Rivianvw.tech",
-    "location": "Berlin",
-    "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-engineering-intern-connected-vehicle-platform-april-september-2027-berlin-134716",
-    "description": "About Us Rivian and Volkswagen Group Technologies is a joint venture between two industry leaders with a clear vision for automotive’s next chapter. From operating systems to zonal controllers to cloud and connectivity solutions, we’re addressing the challenges of electric vehicles through technology that will set the standards for software-defined vehicles around the world. The road to the future is uncharted. By combining our expertise across connectivity, AI, security and more, we’ll map a new way forward. Working together, we’ll create a future that’s more connected, more intelligent, more sustainable for everyone. Candidates must be available full-time from April 1, 2027 - September 30, 2027 . Role Summary Join the Middleware team in building the one-fits-all solution for communication between vehicle, infotainment, cloud, mobile and more. Our solution is a foundational building block of the Software-defined Vehicle, allowing seamless integration of the entire system. Responsibilities You are responsible for setting up an integration scenario in Rivian and Volkswagen Group Technologies’s Berlin office. You get to touch all the different pieces that make up a connected vehicle and work on smoothing out the experience. This is a great opportunity to get a broad insight into modern middleware technologies and dig deeper in any direction from there. You will: Work on real hardware representing vehicles in the field Connect our benches to the official over-the-air update solution for fast testing scenarios Integrate the mobile solution and work with simulator tooling to reproduce customer experience Dig into our Bazel build pipelines to connect dots and automate processes Assist in triaging bugs and commit fixes to real production code Minimum Qualifications Currently pursing in a Master’s degree in Computer Science, Software Engineering or other related technical fields. Fundamentals in programming and data structures; proficiency in at least one language (e.g., C++, Kotlin, Go, Python). Good understanding of linux and android debugging as well as network protocols (TCP/IP, SSH, HTTP) Comfort with Linux command line, Git, repo; knowledge on bazel build tooling is a plus Preferred Qualifications Familiarity with observability tools (perfetto, perf, prometheus) and simple dashboards (datadog, hex). Experience with protobuf and template code generation (jinja). Exposure to messaging/pub‑sub systems (e.g., NATS/Kafka/MQTT) or databases (SQL/NoSQL). Understanding of secure transport and identity basics (TLS certificates, auth tokens). Exposure to containers (Docker) and cloud/Kubernetes basics is a plus; willingness to learn is essential. Curiosity, clear communication, and a collaborative mindset. Total Rewards We build the exceptional — and we believe the people doing that work should be rewarded accordingly. In addition to a competitive base salary, full-time positions may be is eligible to participate in our annual company performance bonus program. Payments are discretionary and not guaranteed; actual amounts depend on company results and the terms of the plan in effect, and require active employment at the time of payout. This role is also eligible for equity in the form of Restricted Stock Units (RSUs), subject to board approval and the terms of our equity incentive plans, including applicable vesting requirements. In addition to our compensation programs, we invest in our people with a comprehensive benefits package designed to support the health, wellbeing, and financial future for full-time employees — including health coverage, retirement savings, time off, and family planning programs. Offerings vary by country. Learn more about our global benefit programs . External candidates can apply for this role through the Rivian and Volkswagen Group Technologies careers site ( https://rivianvw.tech/#careers ). If you are a current employee, please apply through our internal job board . Equal Opportunity Rivian and Volkswagen Group Technologies is committed to creating a diverse environment and is proud to be an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, ancestry, sex, sexual orientation, gender, gender expression, gender identity, genetic information or characteristics, physical or mental disability, marital/domestic partner status, age, military/veteran status, medical condition, or any other characteristic protected by law. We are also committed to ensuring compliance with all applicable fair employment practice laws regarding citizenship and immigration status. Rivian and Volkswagen Group Technologies is committed to ensuring that our hiring process is accessible for persons with disabilities. If you have a disability or limitation, such as those covered by the Americans with Disabilities Act, that requires accommodations to assist you in the search and application process, please email us at ----- style=\"min-height:1.5em\"> Candidate Data Privacy Rivian and Volkswagen Group Technologies” may collect, use and disclose your personal information or personal data (within the meaning of the applicable data protection laws) when you apply for employment and/or participate in our recruitment processes (“Candidate Personal Data”). This data includes contact, demographic, communications, educational, professional, employment, social media/website, network/device, recruiting system usage/interaction, security and preference information. Rivian and Volkswagen Group Technologies may use your Candidate Personal Data for the purposes of (i) tracking interactions with our recruiting system; (ii) carrying out, analyzing and improving our application and recruitment process, including assessing you and your application and conducting employment, background and reference checks; (iii) establishing an employment relationship or entering into an employment contract with you; (iv) complying with our legal, regulatory and corporate governance obligations; (v) record keeping; (vi) ensuring network and information security and preventing fraud; and (vii) as otherwise required or permitted by applicable law. Rivian and Volkswagen Group Technologies may share your Candidate Personal Data with (i) internal personnel who have a need to know such information in order to perform their duties, including individuals on our People Team, Finance, Legal, and the team(s) with the position(s) for which you are applying; (ii) Rivian and Volkswagen Group Technologies affiliates; and (iii) Rivian and Volkswagen Group Technologies’ service providers, including providers of background checks, staffing services, and cloud services. Rivian and Volkswagen Group Technologies may transfer or store internationally your Candidate Personal Data, including to or in the United States, Canada, and the European Union and in the cloud, and this data may be subject to the laws and accessible to the courts, law enforcement and national security authorities of such jurisdictions. If you provide a mobile telephone number as part of your application or during the recruitment process, Rivian and Volkswagen Group Technologies may use that number to contact you via SMS text message for recruitment-related purposes, including scheduling, logistics, and status updates. Message and data rates may apply. You may opt out of SMS communications at any time by replying STOP to any text message you receive from us. Consent to receive SMS messages is not a condition of applying for or being considered for employment. Please see our Candidate Data Privacy Notice (English) and Candidate Data Privacy Notice (Serbian) for more information. -- Please note this job posting represents an open, active vacancy. Additionally, we are not currently accepting applications from third party application services. Find more English Speaking Jobs in Germany on Arbeitnow",
-    "source": "arbeitnow",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "internship",
-    "seniority": "junior",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-18T09:40:11+00:00",
-    "score": 92,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Located in Germany",
-      "No strict German requirement detected",
-      "Builds transferable enterprise/technical experience"
-    ],
-    "first_seen_at": "2026-12-18T13:32:04.272953+00:00"
-  },
-  {
-    "id": "796e84fb2fa594d18d28",
-    "title": "Software Engineering Intern – Infotainment HMI Systems (April - September 2027)",
-    "company": "Rivianvw.tech",
-    "location": "Berlin",
-    "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-engineering-intern-infotainment-hmi-systems-april-september-2027-berlin-300433",
-    "description": "About Us Rivian and Volkswagen Group Technologies is a joint venture between two industry leaders with a clear vision for automotive’s next chapter. From operating systems to zonal controllers to cloud and connectivity solutions, we’re addressing the challenges of electric vehicles through technology that will set the standards for software-defined vehicles around the world. The road to the future is uncharted. By combining our expertise across connectivity, AI, security and more, we’ll map a new way forward. Working together, we’ll create a future that’s more connected, more intelligent, more sustainable for everyone. Candidates must be available full-time from April 1, 2027 - September 30, 2027. Role Summary The Berlin team is looking for a Summer Software Engineering Intern to contribute to infotainment and HMI projects for current and next-generation vehicles. You’ll work with experienced engineers on clearly scoped software and integration tasks involving embedded systems, platform services, physical controls, displays, and other in-vehicle experiences. This internship is designed for a student who is curious about how software interacts with hardware and is eager to learn through hands-on development, debugging, and testing. You’ll receive guidance from your mentor and collaborate with partner teams as you build practical experience in automotive software engineering. Responsibilities Implement and test small, well-defined software changes in C, C++, or Rust, with support from the engineering team. Help investigate issues in infotainment and HMI behavior by reviewing logs, reproducing problems, and documenting findings. Support software integration and validation on development hardware, simulators, or emulators. Assist with testing behaviors related to physical controls, displays, device configuration, or vehicle signals. Write or update technical notes, test procedures, and documentation for your work. Participate in code reviews, design discussions, and team meetings; incorporate feedback and share progress, questions, and blockers. Work with your mentor to deliver a focused project or project milestone during the internship. Minimum Qualifications Currently pursuing a Bachelor’s or Master’s degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field. Familiarity with programming fundamentals and coursework or project experience in C or C++; interest in learning more about embedded software. Basic understanding of data structures, debugging, and version control, or eagerness to develop these skills. Interest in embedded systems, automotive technology, human-machine interaction, or software that interfaces with hardware. Able to communicate clearly, ask questions, collaborate with others, and work through technical problems methodically. Available to work for the duration of the summer internship in Berlin. Preferred Qualifications Personal, academic, or project experience with embedded Linux, microcontrollers, robotics, consumer electronics, or automotive software. Familiarity with tools such as Git, Linux command-line utilities, unit testing, or debugging tools. Exposure to communication interfaces or protocols such as CAN, USB, SPI, I2C, or Ethernet. Interest in Rust or other systems programming languages. Total Rewards We build the exceptional — and we believe the people doing that work should be rewarded accordingly. In addition to a competitive base salary, full-time positions may be is eligible to participate in our annual company performance bonus program. Payments are discretionary and not guaranteed; actual amounts depend on company results and the terms of the plan in effect, and require active employment at the time of payout. This role is also eligible for equity in the form of Restricted Stock Units (RSUs), subject to board approval and the terms of our equity incentive plans, including applicable vesting requirements. In addition to our compensation programs, we invest in our people with a comprehensive benefits package designed to support the health, wellbeing, and financial future for full-time employees — including health coverage, retirement savings, time off, and family planning programs. Offerings vary by country. Learn more about our global benefit programs . External candidates can apply for this role through the Rivian and Volkswagen Group Technologies careers site ( https://rivianvw.tech/#careers ). If you are a current employee, please apply through our internal job board . Equal Opportunity Rivian and Volkswagen Group Technologies is committed to creating a diverse environment and is proud to be an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, ancestry, sex, sexual orientation, gender, gender expression, gender identity, genetic information or characteristics, physical or mental disability, marital/domestic partner status, age, military/veteran status, medical condition, or any other characteristic protected by law. We are also committed to ensuring compliance with all applicable fair employment practice laws regarding citizenship and immigration status. Rivian and Volkswagen Group Technologies is committed to ensuring that our hiring process is accessible for persons with disabilities. If you have a disability or limitation, such as those covered by the Americans with Disabilities Act, that requires accommodations to assist you in the search and application process, please email us at ----- style=\"min-height:1.5em\"> Candidate Data Privacy Rivian and Volkswagen Group Technologies” may collect, use and disclose your personal information or personal data (within the meaning of the applicable data protection laws) when you apply for employment and/or participate in our recruitment processes (“Candidate Personal Data”). This data includes contact, demographic, communications, educational, professional, employment, social media/website, network/device, recruiting system usage/interaction, security and preference information. Rivian and Volkswagen Group Technologies may use your Candidate Personal Data for the purposes of (i) tracking interactions with our recruiting system; (ii) carrying out, analyzing and improving our application and recruitment process, including assessing you and your application and conducting employment, background and reference checks; (iii) establishing an employment relationship or entering into an employment contract with you; (iv) complying with our legal, regulatory and corporate governance obligations; (v) record keeping; (vi) ensuring network and information security and preventing fraud; and (vii) as otherwise required or permitted by applicable law. Rivian and Volkswagen Group Technologies may share your Candidate Personal Data with (i) internal personnel who have a need to know such information in order to perform their duties, including individuals on our People Team, Finance, Legal, and the team(s) with the position(s) for which you are applying; (ii) Rivian and Volkswagen Group Technologies affiliates; and (iii) Rivian and Volkswagen Group Technologies’ service providers, including providers of background checks, staffing services, and cloud services. Rivian and Volkswagen Group Technologies may transfer or store internationally your Candidate Personal Data, including to or in the United States, Canada, and the European Union and in the cloud, and this data may be subject to the laws and accessible to the courts, law enforcement and national security authorities of such jurisdictions. If you provide a mobile telephone number as part of your application or during the recruitment process, Rivian and Volkswagen Group Technologies may use that number to contact you via SMS text message for recruitment-related purposes, including scheduling, logistics, and status updates. Message and data rates may apply. You may opt out of SMS communications at any time by replying STOP to any text message you receive from us. Consent to receive SMS messages is not a condition of applying for or being considered for employment. Please see our Candidate Data Privacy Notice (English) and Candidate Data Privacy Notice (Serbian) for more information. -- Please note this job posting represents an open, active vacancy. Additionally, we are not currently accepting applications from third party application services. Find more English Speaking Jobs in Germany on Arbeitnow",
-    "source": "arbeitnow",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "internship",
-    "seniority": "junior",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-18T09:40:11+00:00",
-    "score": 92,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Located in Germany",
-      "No strict German requirement detected",
-      "Builds transferable enterprise/technical experience"
-    ],
-    "first_seen_at": "2026-12-18T13:32:04.271908+00:00"
-  },
-  {
-    "id": "73ef28d7b9853068939f",
-    "title": "Software Engineering Intern – Build & Developer Infrastructure (April - September 2027)",
-    "company": "Rivianvw.tech",
-    "location": "Berlin",
-    "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-engineering-intern-build-developer-infrastructure-april-september-2027-berlin-114120",
-    "description": "About Us Rivian and Volkswagen Group Technologies is a joint venture between two industry leaders with a clear vision for automotive’s next chapter. From operating systems to zonal controllers to cloud and connectivity solutions, we’re addressing the challenges of electric vehicles through technology that will set the standards for software-defined vehicles around the world. The road to the future is uncharted. By combining our expertise across connectivity, AI, security and more, we’ll map a new way forward. Working together, we’ll create a future that’s more connected, more intelligent, more sustainable for everyone. Candidates must be available full-time from April 1, 2027 - September 30, 2027. About the team Join the Build team that powers how every engineer at RVT turns code into software running on vehicles. We own the Bazel-based build system, CI pipelines and developer tooling behind the whole software stack: embedded ECUs, infotainment, cloud and mobile. Fast, reliable, reproducible builds are a foundation of the software-defined vehicle, and they shape what every team can ship. Responsibilities You'll work on the build and CI infrastructure in RVT's Berlin offices. You'll see how a large multi-language, multi-platform codebase is built, tested and shipped. This is a great chance to get a broad view of modern build systems and developer productivity, then dig deeper in any direction. You will: Write and maintain Bazel rules, macros and toolchains across C++, Kotlin, Go, Python and Rust targets Improve build performance and reliability: remote caching and execution, cutting cache misses, and finding and fixing non-hermetic or flaky builds Help with cross-compilation and packaging for automotive targets (embedded Linux, Android) and container images Automate CI/CD pipelines and connect build outputs to release and over-the-air update workflows Build tooling and dashboards that give engineers insight into build times, test flakiness and resource usage Help developers triage build and CI failures, and commit fixes to production build code Qualifications Minimum Qualifications Pursuing a Master's degree in Computer Science, Software Engineering or another related technical field. Solid fundamentals in programming and data structures; proficiency in at least one language (e.g., Python, Go, C++, Java/Kotlin). Comfort with the Linux command line, shell scripting, Git and repo. Interest in build systems, compilers/toolchains or developer tooling; hands-on Bazel experience (or a similar tool such as Buck, Pants or CMake) is a strong plus. Preferred Qualifications Any exposure to a build system (e.g., Bazel, CMake, Gradle, Make, Cargo), or curiosity about how large codebases are built and tested. Hands-on experience with AI coding tools (e.g., Claude Code, GitHub Copilot, Cursor), or interest in using LLMs to automate developer workflows. Exposure to CI systems (e.g., GitLab CI, GitHub Actions, Buildkite, Jenkins) and artifact management. Understanding of C/C++ compilation and linking, cross-compilation, or the Android build process. Exposure to containers (Docker) and cloud/Kubernetes basics; familiarity with observability and dashboards (Prometheus, Grafana, Datadog, Hex). Curiosity, clear communication and a collaborative mindset: you'll work with nearly every engineering team. Total Rewards We build the exceptional — and we believe the people doing that work should be rewarded accordingly. In addition to a competitive base salary, full-time positions may be is eligible to participate in our annual company performance bonus program. Payments are discretionary and not guaranteed; actual amounts depend on company results and the terms of the plan in effect, and require active employment at the time of payout. This role is also eligible for equity in the form of Restricted Stock Units (RSUs), subject to board approval and the terms of our equity incentive plans, including applicable vesting requirements. In addition to our compensation programs, we invest in our people with a comprehensive benefits package designed to support the health, wellbeing, and financial future for full-time employees — including health coverage, retirement savings, time off, and family planning programs. Offerings vary by country. Learn more about our global benefit programs . External candidates can apply for this role through the Rivian and Volkswagen Group Technologies careers site ( https://rivianvw.tech/#careers ). If you are a current employee, please apply through our internal job board . Equal Opportunity Rivian and Volkswagen Group Technologies is committed to creating a diverse environment and is proud to be an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, ancestry, sex, sexual orientation, gender, gender expression, gender identity, genetic information or characteristics, physical or mental disability, marital/domestic partner status, age, military/veteran status, medical condition, or any other characteristic protected by law. We are also committed to ensuring compliance with all applicable fair employment practice laws regarding citizenship and immigration status. Rivian and Volkswagen Group Technologies is committed to ensuring that our hiring process is accessible for persons with disabilities. If you have a disability or limitation, such as those covered by the Americans with Disabilities Act, that requires accommodations to assist you in the search and application process, please email us at ----- style=\"min-height:1.5em\"> Candidate Data Privacy Rivian and Volkswagen Group Technologies” may collect, use and disclose your personal information or personal data (within the meaning of the applicable data protection laws) when you apply for employment and/or participate in our recruitment processes (“Candidate Personal Data”). This data includes contact, demographic, communications, educational, professional, employment, social media/website, network/device, recruiting system usage/interaction, security and preference information. Rivian and Volkswagen Group Technologies may use your Candidate Personal Data for the purposes of (i) tracking interactions with our recruiting system; (ii) carrying out, analyzing and improving our application and recruitment process, including assessing you and your application and conducting employment, background and reference checks; (iii) establishing an employment relationship or entering into an employment contract with you; (iv) complying with our legal, regulatory and corporate governance obligations; (v) record keeping; (vi) ensuring network and information security and preventing fraud; and (vii) as otherwise required or permitted by applicable law. Rivian and Volkswagen Group Technologies may share your Candidate Personal Data with (i) internal personnel who have a need to know such information in order to perform their duties, including individuals on our People Team, Finance, Legal, and the team(s) with the position(s) for which you are applying; (ii) Rivian and Volkswagen Group Technologies affiliates; and (iii) Rivian and Volkswagen Group Technologies’ service providers, including providers of background checks, staffing services, and cloud services. Rivian and Volkswagen Group Technologies may transfer or store internationally your Candidate Personal Data, including to or in the United States, Canada, and the European Union and in the cloud, and this data may be subject to the laws and accessible to the courts, law enforcement and national security authorities of such jurisdictions. If you provide a mobile telephone number as part of your application or during the recruitment process, Rivian and Volkswagen Group Technologies may use that number to contact you via SMS text message for recruitment-related purposes, including scheduling, logistics, and status updates. Message and data rates may apply. You may opt out of SMS communications at any time by replying STOP to any text message you receive from us. Consent to receive SMS messages is not a condition of applying for or being considered for employment. Please see our Candidate Data Privacy Notice (English) and Candidate Data Privacy Notice (Serbian) for more information. -- Please note this job posting represents an open, active vacancy. Additionally, we are not currently accepting applications from third party application services. Find more English Speaking Jobs in Germany on Arbeitnow",
-    "source": "arbeitnow",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "internship",
-    "seniority": "junior",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-18T09:40:11+00:00",
-    "score": 90,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Located in Germany",
-      "No strict German requirement detected",
-      "Builds transferable enterprise/technical experience"
-    ],
-    "first_seen_at": "2026-12-18T13:32:04.268913+00:00"
-  },
-  {
     "id": "d49ac239475688654de4",
     "title": "Junior Software Engineer Schwerpunkt Projektmanageme (m/w/d)",
     "company": "Steadforce",
@@ -253,58 +175,6 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-12-18T13:32:13.478789+00:00"
-  },
-  {
-    "id": "690db021b6be5dcfd333",
-    "title": "Aushilfe für die Warenverräumung (w/m/d) 5 Std./Wo. in 06237 Leuna",
-    "company": "dm-drogerie markt GmbH + Co. KG",
-    "location": "Leuna, Sachsen Anhalt, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20874-joblocal_a44a02d8-c-S",
-    "description": "Lager- und Transportarbeiter/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-04",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-18T13:32:16.945541+00:00"
-  },
-  {
-    "id": "ed11b1be71a0bf79c068",
-    "title": "Aushilfe Logistik (m/w/d) Lager & Logistik",
-    "company": "ARWA Personaldienstleistungen GmbH",
-    "location": "Halle (Saale), Sachsen Anhalt, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14385-417-2665939-26-S",
-    "description": "Helfer/in - Gastgewerbe",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-04",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-18T13:32:16.945415+00:00"
   },
   {
     "id": "26e57800153b0127ed30",
@@ -697,32 +567,6 @@
     "first_seen_at": "2026-12-18T13:32:13.478517+00:00"
   },
   {
-    "id": "e7cc73f5e6d6cfd30445",
-    "title": "Reinigungskraft (m/w/d) Büroreinigung | Teilzeit",
-    "company": "WISAG Job & Karriere GmbH & Co. KG",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13465-00021a6ad53001-S",
-    "description": "Gebäudereiniger/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-17",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-18T13:32:13.479965+00:00"
-  },
-  {
     "id": "5d97d58ab6cfb66afad6",
     "title": "Teilzeit Glasreiniger Zoo Leipzig (m/w/d)",
     "company": "Wackler Group",
@@ -827,6 +671,32 @@
     "first_seen_at": "2026-12-18T13:32:13.478859+00:00"
   },
   {
+    "id": "e40fa4fcb6a404792e57",
+    "title": "Verkäufer*in - m/w/d (Teilzeit) für unseren HUMANIC St ...",
+    "company": "HUMANIC (eine Marke der Leder & Schuh AG)",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13884-352612-S",
+    "description": "Fachverkäufer/in - Schuhe",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-18",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-19T12:53:15.296150+00:00"
+  },
+  {
     "id": "81bd84b6a51c7dfc779e",
     "title": "Zahntechniker (m/w/d) in Teilzeit / Vollzeit",
     "company": "biodentis GmbH",
@@ -926,6 +796,56 @@
       "English-only role"
     ],
     "first_seen_at": "2026-12-18T13:32:11.192005+00:00"
+  },
+  {
+    "id": "690db021b6be5dcfd333",
+    "title": "Aushilfe für die Warenverräumung (w/m/d) 5 Std./Wo. in 06237 Leuna",
+    "company": "dm-drogerie markt GmbH + Co. KG",
+    "location": "Leuna, Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20874-joblocal_a44a02d8-c-S",
+    "description": "Lager- und Transportarbeiter/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-04",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-18T13:32:16.945541+00:00"
+  },
+  {
+    "id": "ed11b1be71a0bf79c068",
+    "title": "Aushilfe Logistik (m/w/d) Lager & Logistik",
+    "company": "ARWA Personaldienstleistungen GmbH",
+    "location": "Halle (Saale), Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14385-417-2665939-26-S",
+    "description": "Helfer/in - Gastgewerbe",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-04",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-18T13:32:16.945415+00:00"
   },
   {
     "id": "ba06379a709c1b697a5c",
@@ -1476,31 +1396,6 @@
       "English-only role"
     ],
     "first_seen_at": "2026-12-18T13:32:11.193353+00:00"
-  },
-  {
-    "id": "63e84c10449fb47aa186",
-    "title": "Minijob Lagermitarbeiter (m/w/d)",
-    "company": "Logiful GmbH",
-    "location": "Bad Dürrenberg, Sachsen Anhalt, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003867358-S",
-    "description": "Lager- und Transportarbeiter/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-10-16",
-    "score": 70,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-12-18T13:32:11.193290+00:00"
   },
   {
     "id": "3fb11b333e38ed8d498c",
