@@ -203,32 +203,6 @@
     "first_seen_at": "2026-12-18T13:32:13.478587+00:00"
   },
   {
-    "id": "bebdd6b09b17dff6a104",
-    "title": "Minijob / Aushilfe Garten (m/w/d)",
-    "company": "toom Baumarkt GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1475150-8140-1-S",
-    "description": "Einzelhandelskaufmann/-frau",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-10",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-18T13:32:11.192183+00:00"
-  },
-  {
     "id": "461c089e25628316e6b6",
     "title": "Minijob Gartenhelfer(m/w/d)",
     "company": "Kittler Industrie Dienstleistungen service",
@@ -255,32 +229,6 @@
     "first_seen_at": "2026-12-23T14:33:19.929125+00:00"
   },
   {
-    "id": "774b89fb61c8164e77ef",
-    "title": "Minijob Hausmeister/in Schönefeld-Abtnaundorf",
-    "company": "GdWE WV",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208989324-S",
-    "description": "Hausmeister/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-10",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-18T13:32:11.192331+00:00"
-  },
-  {
     "id": "50dd2be820de6d22a3a0",
     "title": "Minijob Verkauf (m/w/d)",
     "company": "Action",
@@ -305,32 +253,6 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-12-18T13:32:11.192536+00:00"
-  },
-  {
-    "id": "86b3cbbacd091f6fcca1",
-    "title": "Minijob: Objektbetreuung und kleine Transporte in Leipzig (m/w/d)",
-    "company": "Karg Consulting GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208987778-S",
-    "description": "Hausmeister/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-10",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-18T13:32:11.192398+00:00"
   },
   {
     "id": "f28e7cf9c5d55fbba3b4",
@@ -489,32 +411,6 @@
     "first_seen_at": "2026-12-21T16:28:46.052105+00:00"
   },
   {
-    "id": "3c0981ef80c7b01ff54c",
-    "title": "Reinigungskraft Teilzeit Lager 04105 Leipzig (m/w/d)",
-    "company": "Wackler Group",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-c87dd8aa-0952-41b4--S",
-    "description": "Helfer/in - Reinigung",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-22",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-22T14:44:15.382075+00:00"
-  },
-  {
     "id": "a9090af4ea56e864c354",
     "title": "Reinigungskraft Teilzeit Lager 04105 Leipzig (m/w/d)",
     "company": "Wackler Holding SE",
@@ -541,6 +437,32 @@
     "first_seen_at": "2026-12-21T16:28:48.366502+00:00"
   },
   {
+    "id": "3c0981ef80c7b01ff54c",
+    "title": "Reinigungskraft Teilzeit Lager 04105 Leipzig (m/w/d)",
+    "company": "Wackler Group",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-c87dd8aa-0952-41b4--S",
+    "description": "Helfer/in - Reinigung",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-22",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-22T14:44:15.382075+00:00"
+  },
+  {
     "id": "a94253d5440b84a03ced",
     "title": "Taxifahrer (m/w/d) in Voll- oder Teilzeit",
     "company": "Taxibetrieb Frank Harsleben",
@@ -565,32 +487,6 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-12-24T14:33:16.389714+00:00"
-  },
-  {
-    "id": "7b7424605fe96987afdd",
-    "title": "Verkäufer (m/w/d) Teilzeit",
-    "company": "Dirk Rossmann GmbH",
-    "location": "Leipzig, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12942-1662534-1-S",
-    "description": "Verkäufer/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-10",
-    "score": 74,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role",
-      "Recently posted"
-    ],
-    "first_seen_at": "2026-12-18T13:32:13.478657+00:00"
   },
   {
     "id": "43e32e005a2be4446271",
@@ -721,31 +617,6 @@
     "first_seen_at": "2026-12-18T13:32:11.192005+00:00"
   },
   {
-    "id": "690db021b6be5dcfd333",
-    "title": "Aushilfe für die Warenverräumung (w/m/d) 5 Std./Wo. in 06237 Leuna",
-    "company": "dm-drogerie markt GmbH + Co. KG",
-    "location": "Leuna, Sachsen Anhalt, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20874-joblocal_a44a02d8-c-S",
-    "description": "Lager- und Transportarbeiter/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-04",
-    "score": 72,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-12-18T13:32:16.945541+00:00"
-  },
-  {
     "id": "ed11b1be71a0bf79c068",
     "title": "Aushilfe Logistik (m/w/d) Lager & Logistik",
     "company": "ARWA Personaldienstleistungen GmbH",
@@ -871,6 +742,31 @@
     "first_seen_at": "2026-12-18T13:32:15.215591+00:00"
   },
   {
+    "id": "bebdd6b09b17dff6a104",
+    "title": "Minijob / Aushilfe Garten (m/w/d)",
+    "company": "toom Baumarkt GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1475150-8140-1-S",
+    "description": "Einzelhandelskaufmann/-frau",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-10",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-18T13:32:11.192183+00:00"
+  },
+  {
     "id": "26b313c4bb0a39600e9b",
     "title": "Minijob Altenpflegehelfer (m/w/d)",
     "company": "TRUECARE GmbH NL Leipzig",
@@ -946,6 +842,31 @@
     "first_seen_at": "2026-12-18T13:32:11.193054+00:00"
   },
   {
+    "id": "774b89fb61c8164e77ef",
+    "title": "Minijob Hausmeister/in Schönefeld-Abtnaundorf",
+    "company": "GdWE WV",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208989324-S",
+    "description": "Hausmeister/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-10",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-18T13:32:11.192331+00:00"
+  },
+  {
     "id": "9873706a1e5d5c7fa8bd",
     "title": "Minijob Pflegefachkraft (m/w/d)",
     "company": "TRUECARE GmbH NL Leipzig",
@@ -996,6 +917,31 @@
     "first_seen_at": "2026-12-18T13:32:11.192798+00:00"
   },
   {
+    "id": "86b3cbbacd091f6fcca1",
+    "title": "Minijob: Objektbetreuung und kleine Transporte in Leipzig (m/w/d)",
+    "company": "Karg Consulting GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208987778-S",
+    "description": "Hausmeister/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-10",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-18T13:32:11.192398+00:00"
+  },
+  {
     "id": "7afcd6de89bd4d2b0d54",
     "title": "Mitarbeiter (w/m/d) IKEA Gastronomie - Studentenjob / Teilzeit (8 Std./Woche)",
     "company": "Ikea Deutschland GmbH & Co KG",
@@ -1044,6 +990,31 @@
       "English-only role"
     ],
     "first_seen_at": "2026-12-18T13:32:16.945644+00:00"
+  },
+  {
+    "id": "7b7424605fe96987afdd",
+    "title": "Verkäufer (m/w/d) Teilzeit",
+    "company": "Dirk Rossmann GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12942-1662534-1-S",
+    "description": "Verkäufer/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-10",
+    "score": 72,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-18T13:32:13.478657+00:00"
   },
   {
     "id": "81bd84b6a51c7dfc779e",
