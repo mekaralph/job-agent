@@ -25,31 +25,6 @@
     "first_seen_at": "2026-12-18T13:32:08.931919+00:00"
   },
   {
-    "id": "e85bdc5ace25ae648d52",
-    "title": "Junior Software Engineer (m/w/d) Fullstack, CHECK24 Versicherungen Gesundheit",
-    "company": "CHECK24 - InsurTech",
-    "location": "Hamburg, Hamburg, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2377405-S",
-    "description": "Softwareentwickler/in",
-    "source": "bundesagentur",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "entry-level",
-    "seniority": "junior",
-    "employer_category": "Accessible",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-13",
-    "score": 86,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-12-18T13:32:08.932163+00:00"
-  },
-  {
     "id": "e01a5b9e686a98cd602e",
     "title": "Algorithmic Software Engineer - Junior/Mid-Level (All Genders)",
     "company": "Zalando SE",
@@ -383,6 +358,32 @@
       "Recently posted"
     ],
     "first_seen_at": "2026-12-18T13:32:13.478517+00:00"
+  },
+  {
+    "id": "7a0077e849a80469df14",
+    "title": "Pflegehelfer/-in - Minijob",
+    "company": "Pflegedienst ProfiVital GmbH",
+    "location": "Markranstädt, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004205352-S",
+    "description": "Altenpflegehelfer/in",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "minijob",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-12-27",
+    "score": 74,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role",
+      "Recently posted"
+    ],
+    "first_seen_at": "2026-12-27T14:08:35.247267+00:00"
   },
   {
     "id": "10632326c30487bedaa0",
@@ -1265,31 +1266,6 @@
       "English-only role"
     ],
     "first_seen_at": "2026-12-18T13:32:11.192471+00:00"
-  },
-  {
-    "id": "09f8848a10b3f08403c3",
-    "title": "Minijob Aushilfsverkäufer (m/w/d)",
-    "company": "mister*lady GmbH",
-    "location": "Leuna, Sachsen Anhalt, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003401739-S",
-    "description": "Verkäufer/in",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "minijob",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-07-17",
-    "score": 70,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-12-18T13:32:11.193353+00:00"
   },
   {
     "id": "5def9a09aac676c266d2",
