@@ -76,31 +76,6 @@
     "first_seen_at": "2026-12-18T13:32:08.932297+00:00"
   },
   {
-    "id": "20db9f894676aa7ef8fe",
-    "title": "Junior Software Engineer mit Schwerpunkt Linux (w/m/d) - Defence",
-    "company": "Brunel GmbH",
-    "location": "Bremen, Bremen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12362-TR310519_7720CS-S",
-    "description": "IT-Systemadministrator/in",
-    "source": "bundesagentur",
-    "category": "field",
-    "role_family": "field",
-    "role_type": "entry-level",
-    "seniority": "junior",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-12-02",
-    "score": 85,
-    "reasons": [
-      "Credible Software Engineer entry point",
-      "Clear entry-level/student framing",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-12-18T13:32:08.931705+00:00"
-  },
-  {
     "id": "060b9b31b6530e4cb06d",
     "title": "Junior Software Engineer mit Schwerpunkt Big Data (m/w/d) 26039-ICNB01",
     "company": "NG Engineering Consulting GmbH",
@@ -178,12 +153,12 @@
     "first_seen_at": "2026-12-28T17:25:14.729944+00:00"
   },
   {
-    "id": "50dd2be820de6d22a3a0",
-    "title": "Minijob Verkauf (m/w/d)",
-    "company": "Action",
-    "location": "Großpösna, Sachsen, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5031580814-S",
-    "description": "Verkäufer/in",
+    "id": "d363e3a0355210d9cb46",
+    "title": "Ferrero Warenverräumung / Regalpflege / Merchandising (m/w/d) Minijob",
+    "company": "TMS Trademarketing Service GmbH",
+    "location": "Leipzig, Sachsen, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16287-tmstr723653_3-S",
+    "description": "Helfer/in - Verkauf",
     "source": "bundesagentur",
     "category": "part-time",
     "role_family": "part-time",
@@ -192,7 +167,7 @@
     "employer_category": "Core",
     "language_requirement": "open",
     "remote": false,
-    "published_at": "2026-12-17",
+    "published_at": "2026-12-30",
     "score": 74,
     "reasons": [
       "Credible Part-time & Minijob entry point",
@@ -201,7 +176,7 @@
       "English-only role",
       "Recently posted"
     ],
-    "first_seen_at": "2026-12-18T13:32:11.192536+00:00"
+    "first_seen_at": "2026-12-31T14:59:45.075693+00:00"
   },
   {
     "id": "f28e7cf9c5d55fbba3b4",
@@ -534,31 +509,6 @@
       "English-only role"
     ],
     "first_seen_at": "2026-12-18T13:32:13.478587+00:00"
-  },
-  {
-    "id": "da544a6f93931f0f82b7",
-    "title": "Lagermitarbeiter (w/m/d) - Studentenjob/ Teilzeit (8 Std./Woche)",
-    "company": "Ikea Deutschland GmbH & Co KG",
-    "location": "Leuna, Sachsen Anhalt, Deutschland",
-    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16971-499547832-S",
-    "description": "Fachkraft - Lagerlogistik",
-    "source": "bundesagentur",
-    "category": "part-time",
-    "role_family": "part-time",
-    "role_type": "part-time",
-    "seniority": "neutral",
-    "employer_category": "Core",
-    "language_requirement": "open",
-    "remote": false,
-    "published_at": "2026-11-30",
-    "score": 72,
-    "reasons": [
-      "Credible Part-time & Minijob entry point",
-      "Experience level not clearly stated",
-      "Located in Germany",
-      "English-only role"
-    ],
-    "first_seen_at": "2026-12-18T13:32:15.215591+00:00"
   },
   {
     "id": "bebdd6b09b17dff6a104",
@@ -1109,6 +1059,31 @@
       "English-only role"
     ],
     "first_seen_at": "2026-12-18T13:32:15.215673+00:00"
+  },
+  {
+    "id": "da544a6f93931f0f82b7",
+    "title": "Lagermitarbeiter (w/m/d) - Studentenjob/ Teilzeit (8 Std./Woche)",
+    "company": "Ikea Deutschland GmbH & Co KG",
+    "location": "Leuna, Sachsen Anhalt, Deutschland",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16971-499547832-S",
+    "description": "Fachkraft - Lagerlogistik",
+    "source": "bundesagentur",
+    "category": "part-time",
+    "role_family": "part-time",
+    "role_type": "part-time",
+    "seniority": "neutral",
+    "employer_category": "Core",
+    "language_requirement": "open",
+    "remote": false,
+    "published_at": "2026-11-30",
+    "score": 70,
+    "reasons": [
+      "Credible Part-time & Minijob entry point",
+      "Experience level not clearly stated",
+      "Located in Germany",
+      "English-only role"
+    ],
+    "first_seen_at": "2026-12-18T13:32:15.215591+00:00"
   },
   {
     "id": "8e8d35583030756e2ee4",
